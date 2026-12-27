@@ -2,33 +2,37 @@
 
 # Make images and short videos with AI
 
-Updated November 25, 2026
-
 Describe what you want and get it in the chat: an illustration, a photo-style image, a short video clip. Photo filters restyle a photo you choose.
 
-## How to do it in Omnimo
+You finish in the app. [Get Omnimo for iPhone, iPad and Mac](https://apps.apple.com/app/id6504996891)
 
-1. Open Explore and pick Generate image or Create video, or Photo filters to restyle a photo.
+## How it works
 
-2. Describe it: subject, style, light, framing. *A watercolor of a lighthouse at dawn, soft light.*
+### **1**Open Generate image
 
-3. Not right? Change one thing at a time and try again.
+Open Explore and pick Generate image or Create video, or Photo filters to restyle a photo.
 
-## Which model
+### **2**Describe it
+
+Describe it: subject, style, light, framing. *A watercolor of a lighthouse at dawn, soft light.*
+
+### **3**Try again, one change at a time
+
+Not right? Change one thing at a time and try again.
+
+## Good to know
+
+### Which model to pick
 
 Images and videos are paid in credits, not messages. One image a day is free. Omnimo Pro includes credits every period, and credit packs (300 for $4.99, 700 for $9.99, 1600 for $19.99 in the US) never expire. Each image or video model costs a set number of credits, shown in the app.
 
-## Where your data goes
+### Where your data goes
 
-The description you write, and a photo you restyle, go to fal.ai, which runs the image and video models. [Privacy policy](https://omnimo.ai/privacy.html).
+The description you write, and a photo you restyle, go to fal.ai, which runs the image and video models.
 
-## Prompts to start with
+### Prompts to start with
 
-- [A clean product photo](https://omnimo.ai/prompts/images/product-photo.html)
-
-- [An illustration in a style](https://omnimo.ai/prompts/images/illustration-style.html)
-
-- [Logo ideas](https://omnimo.ai/prompts/images/logo-ideas.html)
+From the prompt library: [a clean product photo](https://omnimo.ai/prompts/images/product-photo.html), [an illustration in a style](https://omnimo.ai/prompts/images/illustration-style.html), [logo ideas](https://omnimo.ai/prompts/images/logo-ideas.html).
 
 ## Questions
 
@@ -40,8 +44,16 @@ One image a day is free. More images, and video, use credits, which Pro includes
 
 Yes, short clips, as part of Pro and paid in credits.
 
-[Get Omnimo — free](https://apps.apple.com/app/id6504996891)
+### Can I use it in the browser?
 
-Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
+No, Omnimo has no web version. It is an app for iPhone, iPad and Mac. The box at the top of this page copies your text so you can paste it into the app.
+
+## More tools
+
+[AI video generator](https://omnimo.ai/tools/video-generator.html)[AI photo filters](https://omnimo.ai/tools/photo-filters.html)[AI sticker maker](https://omnimo.ai/tools/sticker-maker.html)[Photo to watercolor](https://omnimo.ai/tools/photo-to-watercolor.html)
+
+[All tools](https://omnimo.ai/tools/)
+
+Published by the Omnimo team · Last updated December 27, 2026 · Checked against version 2.8.0 of the app · [Fact sheet](https://omnimo.ai/facts.html) Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
 
 Source: https://omnimo.ai/use-cases/image-generator.html

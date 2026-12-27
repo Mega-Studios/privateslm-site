@@ -2,33 +2,37 @@
 
 # Homework help with AI: photo of the problem, step-by-step answer
 
-Updated November 25, 2026
-
 Take a photo of the problem, or type it, and ask for an explanation you can follow. The point is to understand it: ask for the steps, a hint, or a similar problem to try yourself.
 
-## How to do it in Omnimo
+You finish in the app. [Get Omnimo for iPhone, iPad and Mac](https://apps.apple.com/app/id6504996891)
 
-1. Take or choose a photo of the problem. The photo goes to the model without its location.
+## How it works
 
-2. Ask: *Explain how to solve this step by step. Don't just give the answer.*
+### **1**Show the problem
 
-3. Stuck on one step? Ask about that step. Want practice? *Give me a similar problem.*
+Take or choose a photo of the problem. The photo goes to the model without its location.
 
-## Which model
+### **2**Ask for the steps
+
+Ask: *Explain how to solve this step by step. Don't just give the answer.*
+
+### **3**Practise
+
+Stuck on one step? Ask about that step. Want practice? *Give me a similar problem.*
+
+## Good to know
+
+### Which model to pick
 
 Photo questions need a model that sees photos: most do, including the free GPT-6 Luna, Claude Haiku 5.5 and Gemini 3.1 Flash-Lite. For hard math, try a flagship and compare with a second model in the same chat: models can make mistakes, and a disagreement is a reason to check.
 
-## Where your data goes
+### Where your data goes
 
-The photo goes to the model answering, without its location, through Omnimo's server, which doesn't keep it. [Privacy policy](https://omnimo.ai/privacy.html).
+The photo goes to the model answering, without its location, through Omnimo's server, which doesn't keep it.
 
-## Prompts to start with
+### Prompts to start with
 
-- [Explain a problem step by step](https://omnimo.ai/prompts/study/explain-step-by-step.html)
-
-- [Quiz me on a topic](https://omnimo.ai/prompts/study/quiz-me.html)
-
-- [Explain it simply](https://omnimo.ai/prompts/study/explain-like-im-12.html)
+From the prompt library: [explain a problem step by step](https://omnimo.ai/prompts/study/explain-step-by-step.html), [quiz me on a topic](https://omnimo.ai/prompts/study/quiz-me.html), [explain it simply](https://omnimo.ai/prompts/study/explain-like-im-12.html).
 
 ## Questions
 
@@ -40,8 +44,16 @@ Yes, to start: a few cloud messages a day are free, photo questions included. Om
 
 Check it. AI can make mistakes, especially in long calculations. Asking a second model the same question in the same chat is a quick way to catch one.
 
-[Get Omnimo — free](https://apps.apple.com/app/id6504996891)
+### Can I use it in the browser?
 
-Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
+No, Omnimo has no web version. It is an app for iPhone, iPad and Mac. The box at the top of this page copies your text so you can paste it into the app.
+
+## More tools
+
+[Math solver](https://omnimo.ai/tools/math-solver.html)[Ask about a photo](https://omnimo.ai/use-cases/photo-questions.html)[Text summarizer](https://omnimo.ai/tools/summarizer.html)[Grammar checker](https://omnimo.ai/tools/grammar-checker.html)
+
+[All tools](https://omnimo.ai/tools/)
+
+Published by the Omnimo team · Last updated December 27, 2026 · Checked against version 2.8.0 of the app · [Fact sheet](https://omnimo.ai/facts.html) Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
 
 Source: https://omnimo.ai/use-cases/homework.html

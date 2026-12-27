@@ -4,6 +4,9 @@ English pages. The words are in i18n_<lang>.py; the facts are the same as in Eng
 """
 
 import copy
+import re
+
+import layout  # used only when a page is built
 
 from .common import APP_STORE, LANGS
 from .competitors import APPS, store
@@ -34,21 +37,6 @@ def table(head, rows):
     return "\n".join(out)
 
 
-def nav(code):
-    items = "\n".join(f'      <a href="{h}">{l}</a>' for l, h in LANGS[code]["nav"])
-    return (f'  <nav>\n    <a class="logo" href="/{LANGS[code]["dir"]}/">Omni<span>mo</span></a>\n'
-            f'    <div class="links">\n{items}\n    </div>\n  </nav>')
-
-
-def footer(code, alternates):
-    links = "\n".join(f'    <a href="{h}">{l}</a>' for l, h in LANGS[code]["footer"])
-    langs = " · ".join(
-        f'<a href="/{p.replace("index.html", "")}" hreflang="{c}" lang="{c}">{LANGS[c]["name"]}</a>'
-        for c, p in alternates.items() if c != code)
-    return (f'  <footer>\n    <span>© 2026 Omnimo</span>\n    <span class="langs">{langs}</span>\n'
-            f'    <span class="spacer"></span>\n{links}\n  </footer>')
-
-
 def software_ld(code, home_ld, text):
     data = copy.deepcopy(home_ld)
     data["description"] = text
@@ -63,42 +51,25 @@ def software_ld(code, home_ld, text):
 def home_page(code, home_ld):
     t = TEXTS[code]["home"]
     alts = alternates_for("index.html")
-    stats = "\n".join(f'        <div class="stat"><div class="num">{n}</div><div class="label">{l}</div></div>'
-                      for n, l in t["stats"])
     panels = []
-    for kicker, h2, sub, button in t["panels"]:
-        cta = f'\n      <div class="cta"><a class="btn" href="{button[1]}">{button[0]}</a></div>' if button else ""
-        panels.append(f'  <section class="panel">\n    <div class="inner">\n      <div class="kicker">{kicker}</div>\n'
-                      f'      <h2>{h2}</h2>\n      <p class="sub">{sub}</p>{cta}\n    </div>\n  </section>')
+    for i, (kicker, h2, sub, button) in enumerate(t["panels"]):
+        cta = f'\n      <p class="all"><a class="btn" href="{button[1]}">{button[0]}</a></p>' if button else ""
+        name = ' id="models"' if i == 0 else ""
+        panels.append(f'    <section class="band center"{name}>\n      <p class="kicker">{kicker}</p>\n'
+                      f'      <h2>{re.sub(" *<br> *", "" if code == "ja" else " ", h2)}</h2>\n      <p class="under">{sub}</p>{cta}\n    </section>')
     faq = "\n".join(f"      <h3>{q}</h3>\n      <p>{a}</p>" for q, a in t["faq"])
     compares = "\n".join(
         f'        <li><a href="/{LANGS[code]["dir"]}/compare/{SLUG[k]}.html">'
         f'{TEXTS[code]["cmp"]["h1"].format(name=TEXTS[code]["cmp"]["apps"][k]["name"])}</a></li>' for k in COMPARE_KEYS)
     facts = "\n".join(f"        <tr><th>{a}</th><td>{b}</td></tr>" for a, b in t["facts"])
-    raw = f"""{nav(code)}
-
-  <section class="panel hero">
-    <div class="inner">
-      <a class="rename-note" href="/blog/privateslm-is-now-omnimo.html"><strong>{t['rename'][0]}</strong> <span>{t['rename'][1]}</span></a>
-      <div class="kicker">{t['kicker']}</div>
-      <h1>{t['h1']}</h1>
-      <p class="sub">{t['sub']}</p>
-      <div class="cta">
-        <a class="btn solid" href="{APP_STORE}">{t['download']}</a>
-        <a class="btn" href="#models">{t['see_models']}</a>
-      </div>
-      <div class="stats">
-{stats}
-      </div>
-    </div>
-  </section>
-
-{panels[0].replace('<section class="panel">', '<section class="panel" id="models">', 1)}
-
-{chr(10).join(panels[1:])}
-
-  <section class="facts" id="facts">
-    <div class="wrap">
+    note = f'<a href="/blog/privateslm-is-now-omnimo.html"><strong>{t["rename"][0]}</strong> {t["rename"][1]}</a>'
+    h1 = re.sub(" *<br> *", "" if code == "ja" else " ", t["h1"])
+    path = f"{LANGS[code]['dir']}/index.html"
+    raw = f"""{layout.header(path, code, alts)}
+  <main>
+{layout.first_screen(code, h1, t["sub"], note)}
+{chr(10).join(panels)}
+    <section class="band" id="facts">
     <article>
       <h2>{t['facts_h2']}</h2>
       <table>
@@ -117,10 +88,10 @@ def home_page(code, home_ld):
       <div class="cta"><a class="btn solid" href="{APP_STORE}">{LANGS[code]['cta']}</a></div>
       <p class="fine">{LANGS[code]['fine']}</p>
     </article>
-    </div>
-  </section>
-
-{footer(code, alts)}"""
+    </section>
+  </main>
+{layout.footer(path, code, alts)}
+{layout.dialog(code)}"""
     return {
         "path": f"{LANGS[code]['dir']}/index.html", "lang": code, "title": t["title"], "description": t["description"],
         "og_title": t["og_title"], "og_type": "website", "h1": t["og_title"], "schema": "WebPage", "raw": raw,

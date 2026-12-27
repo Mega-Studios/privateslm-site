@@ -2,33 +2,37 @@
 
 # Write emails with AI on iPhone and Mac
 
-Updated November 25, 2026
-
 Tell Omnimo who the email is for and what it needs to say, or paste the email you got, and get a draft to edit. Set the tone of replies in any chat, or make an assistant that always writes the way you do.
 
-## How to do it in Omnimo
+You finish in the app. [Get Omnimo for iPhone, iPad and Mac](https://apps.apple.com/app/id6504996891)
 
-1. Paste the email you are answering, or describe the one you need.
+## How it works
 
-2. Ask: *Reply politely, decline the meeting, suggest next week.*
+### **1**Paste or describe
 
-3. Refine: *Shorter*, *Warmer*, *More formal*. Or select text in any app and use Rephrase, which runs on the device.
+Paste the email you are answering, or describe the one you need.
 
-## Which model
+### **2**Say what you want
+
+Ask: *Reply politely, decline the meeting, suggest next week.*
+
+### **3**Refine
+
+Refine: *Shorter*, *Warmer*, *More formal*. Or select text in any app and use Rephrase, which runs on the device.
+
+## Good to know
+
+### Which model to pick
 
 Any model writes a good short email; the free ones are fine. For a sensitive message, try a flagship like Claude Sonnet 5.5 and compare with GPT-6 Sol in the same chat.
 
-## Where your data goes
+### Where your data goes
 
-Pasted text goes to the model you picked through Omnimo's server, and is not kept. Rephrase in Siri and Shortcuts uses Apple Intelligence on the device. [Privacy policy](https://omnimo.ai/privacy.html).
+Pasted text goes to the model you picked through Omnimo's server, and is not kept. Rephrase in Siri and Shortcuts uses Apple Intelligence on the device.
 
-## Prompts to start with
+### Prompts to start with
 
-- [Decline politely](https://omnimo.ai/prompts/email/polite-decline.html)
-
-- [Follow up without being pushy](https://omnimo.ai/prompts/email/follow-up.html)
-
-- [Reply to a complaint](https://omnimo.ai/prompts/email/reply-to-complaint.html)
+From the prompt library: [decline politely](https://omnimo.ai/prompts/email/polite-decline.html), [follow up without being pushy](https://omnimo.ai/prompts/email/follow-up.html), [reply to a complaint](https://omnimo.ai/prompts/email/reply-to-complaint.html).
 
 ## Questions
 
@@ -40,8 +44,16 @@ No. Omnimo writes the draft; you copy it into your mail app and send it.
 
 Make an assistant with instructions about your style, or paste an email you wrote and ask it to match.
 
-[Get Omnimo — free](https://apps.apple.com/app/id6504996891)
+### Can I use it in the browser?
 
-Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
+No, Omnimo has no web version. It is an app for iPhone, iPad and Mac. The box at the top of this page copies your text so you can paste it into the app.
+
+## More tools
+
+[Paraphraser](https://omnimo.ai/tools/paraphraser.html)[Grammar checker](https://omnimo.ai/tools/grammar-checker.html)[Business letter generator](https://omnimo.ai/tools/business-letter-generator.html)[AI translator](https://omnimo.ai/use-cases/translate.html)
+
+[All tools](https://omnimo.ai/tools/)
+
+Published by the Omnimo team · Last updated December 27, 2026 · Checked against version 2.8.0 of the app · [Fact sheet](https://omnimo.ai/facts.html) Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
 
 Source: https://omnimo.ai/use-cases/email.html

@@ -2,33 +2,37 @@
 
 # Translate with AI on iPhone, iPad and Mac
 
-Updated November 25, 2026
-
 Paste text, take a photo of a sign or a menu, or attach a document, and ask for a translation in the tone you need: formal, casual, or word for word with notes. Omnimo speaks 46 languages.
 
-## How to do it in Omnimo
+You finish in the app. [Get Omnimo for iPhone, iPad and Mac](https://apps.apple.com/app/id6504996891)
 
-1. Paste the text, or attach a photo or file.
+## How it works
 
-2. Ask: *Translate into Spanish, keep it formal*, or *Translate and explain any idioms*.
+### **1**Add the text
 
-3. For a quick translation from any app, use the Translate shortcut in Siri and Shortcuts, which runs on the device.
+Paste the text, or attach a photo or file.
 
-## Which model
+### **2**Say the tone
+
+Ask: *Translate into Spanish, keep it formal*, or *Translate and explain any idioms*.
+
+### **3**Or use a shortcut
+
+For a quick translation from any app, use the Translate shortcut in Siri and Shortcuts, which runs on the device.
+
+## Good to know
+
+### Which model to pick
 
 Apple Intelligence translates free and offline on supported devices and languages. For long or nuanced texts, a cloud model like Claude Sonnet 5.5, GPT-6 Sol or Mistral Large 4 is a good choice.
 
-## Where your data goes
+### Where your data goes
 
-With Apple Intelligence the text stays on the device. With a cloud model it goes through Omnimo's server to the model's maker to get the answer, and is not kept. [Privacy policy](https://omnimo.ai/privacy.html).
+With Apple Intelligence the text stays on the device. With a cloud model it goes through Omnimo's server to the model's maker to get the answer, and is not kept.
 
-## Prompts to start with
+### Prompts to start with
 
-- [Translate and keep the tone](https://omnimo.ai/prompts/language/translate-keep-tone.html)
-
-- [Translate a sign or menu from a photo](https://omnimo.ai/prompts/language/translate-photo.html)
-
-- [Practice a conversation](https://omnimo.ai/prompts/language/practice-conversation.html)
+From the prompt library: [translate and keep the tone](https://omnimo.ai/prompts/language/translate-keep-tone.html), [translate a sign or menu from a photo](https://omnimo.ai/prompts/language/translate-photo.html), [practice a conversation](https://omnimo.ai/prompts/language/practice-conversation.html).
 
 ## Questions
 
@@ -40,8 +44,16 @@ With Apple Intelligence, yes, on supported devices and in the languages it suppo
 
 The app is in 46 languages, and the cloud models translate between many more.
 
-[Get Omnimo — free](https://apps.apple.com/app/id6504996891)
+### Can I use it in the browser?
 
-Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
+No, Omnimo has no web version. It is an app for iPhone, iPad and Mac. The box at the top of this page copies your text so you can paste it into the app.
+
+## More tools
+
+[Grammar checker](https://omnimo.ai/tools/grammar-checker.html)[Ask about a photo](https://omnimo.ai/use-cases/photo-questions.html)[Voice chat with AI](https://omnimo.ai/tools/voice-chat.html)[Travel planner](https://omnimo.ai/tools/travel-planner.html)
+
+[All tools](https://omnimo.ai/tools/)
+
+Published by the Omnimo team · Last updated December 27, 2026 · Checked against version 2.8.0 of the app · [Fact sheet](https://omnimo.ai/facts.html) Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
 
 Source: https://omnimo.ai/use-cases/translate.html

@@ -2,33 +2,37 @@
 
 # Ask AI about a photo
 
-Updated November 25, 2026
-
 Show Omnimo what is in front of you and ask about it: a plant, a label, an error on a screen, a broken part, a chart, a page of handwriting.
 
-## How to do it in Omnimo
+You finish in the app. [Get Omnimo for iPhone, iPad and Mac](https://apps.apple.com/app/id6504996891)
 
-1. Tap the camera or photo button in a chat and take or choose a photo.
+## How it works
 
-2. Ask: *What is this?*, *What does it say?*, *How do I fix it?*
+### **1**Take a photo
 
-3. Follow up in the same chat; Omnimo sends the newest photos with your questions.
+Tap the camera or photo button in a chat and take or choose a photo.
 
-## Which model
+### **2**Ask
+
+Ask: *What is this?*, *What does it say?*, *How do I fix it?*
+
+### **3**Follow up
+
+Follow up in the same chat; Omnimo sends the newest photos with your questions.
+
+## Good to know
+
+### Which model to pick
 
 Most models in Omnimo can see photos, including the free GPT-6 Luna, Claude Haiku 5.5, Gemini 3.1 Flash-Lite and Qwen 3.8 Flash. Three can't (DeepSeek V4 Flash, DeepSeek V4 Pro and GLM 5.3); with a photo in the chat, Omnimo switches to one that can and says so.
 
-## Where your data goes
+### Where your data goes
 
-The photo goes to the model answering, without its location and other metadata, through Omnimo's server, which doesn't keep it. [Privacy policy](https://omnimo.ai/privacy.html).
+The photo goes to the model answering, without its location and other metadata, through Omnimo's server, which doesn't keep it.
 
-## Prompts to start with
+### Prompts to start with
 
-- [What is this?](https://omnimo.ai/prompts/photos/what-is-this.html)
-
-- [How do I fix it?](https://omnimo.ai/prompts/photos/fix-it.html)
-
-- [Read a label and explain it](https://omnimo.ai/prompts/photos/read-label.html)
+From the prompt library: [What is this?](https://omnimo.ai/prompts/photos/what-is-this.html), [how do i fix it?](https://omnimo.ai/prompts/photos/fix-it.html), [read a label and explain it](https://omnimo.ai/prompts/photos/read-label.html).
 
 ## Questions
 
@@ -40,8 +44,16 @@ Yes, within the free plan's few cloud messages a day.
 
 No; photo questions go to a cloud model that can see them.
 
-[Get Omnimo — free](https://apps.apple.com/app/id6504996891)
+### Can I use it in the browser?
 
-Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
+No, Omnimo has no web version. It is an app for iPhone, iPad and Mac. The box at the top of this page copies your text so you can paste it into the app.
+
+## More tools
+
+[AI homework helper](https://omnimo.ai/use-cases/homework.html)[AI translator](https://omnimo.ai/use-cases/translate.html)[AI photo filters](https://omnimo.ai/tools/photo-filters.html)[Fact checker](https://omnimo.ai/tools/fact-checker.html)
+
+[All tools](https://omnimo.ai/tools/)
+
+Published by the Omnimo team · Last updated December 27, 2026 · Checked against version 2.8.0 of the app · [Fact sheet](https://omnimo.ai/facts.html) Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
 
 Source: https://omnimo.ai/use-cases/photo-questions.html

@@ -26,7 +26,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import layout  # noqa: E402
 import promo  # noqa: E402
+from promo import relative  # noqa: E402
 from pagedata import all_pages  # noqa: E402
 from pagedata.common import SITE, UPDATED, APP_STORE, LANGS  # noqa: E402
 
@@ -60,21 +62,6 @@ def href_of(path: str) -> str:
     if path.endswith("/index.html"):
         return "/" + path[:-len("index.html")]
     return "/" + path
-
-
-def relative(path: str, body: str) -> str:
-    """Turn root links (href="/models/") into links relative to the page."""
-    depth = path.count("/")
-    up = "../" * depth
-
-    def fix(match):
-        target = match.group(2)
-        rel = up + target[1:]
-        if rel == "":
-            rel = "./"
-        return f'{match.group(1)}="{rel}'
-
-    return re.sub(r'\b(href|src)="(/(?!/)[^"]*)', fix, body)
 
 
 def ld(data: dict) -> str:
@@ -131,34 +118,6 @@ def hreflang_links(page) -> list:
     return lines
 
 
-def nav(page) -> str:
-    lang = page.get("lang", "en")
-    items = LANGS[lang]["nav"]
-    links = "\n".join(f'      <a href="{href}">{label}</a>' for label, href in items)
-    return f"""  <nav>
-    <a class="logo" href="{LANGS[lang]['home']}">Omni<span>mo</span></a>
-    <div class="links">
-{links}
-    </div>
-  </nav>"""
-
-
-def footer(page) -> str:
-    lang = page.get("lang", "en")
-    items = LANGS[lang]["footer"]
-    links = "\n".join(f'    <a href="{href}">{label}</a>' for label, href in items)
-    langs = ""
-    if page.get("alternates"):
-        others = [f'<a href="{href_of(p)}" hreflang="{code}" lang="{code}">{LANGS[code]["name"]}</a>'
-                  for code, p in page["alternates"].items() if code != lang]
-        langs = '\n    <span class="langs">' + " · ".join(others) + "</span>"
-    return f"""  <footer>
-    <span>© 2026 Omnimo</span>{langs}
-    <span class="spacer"></span>
-{links}
-  </footer>"""
-
-
 def faq_html(page) -> str:
     if not page.get("faq"):
         return ""
@@ -194,6 +153,7 @@ def render(page) -> str:
         f'  <meta name="description" content="{attr(page["description"])}">',
         '  <link rel="stylesheet" href="/assets/style.css">',
         '  <link rel="icon" href="/assets/favicon.png">',
+        '  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">',
         f'  <link rel="canonical" href="{canonical}">',
         *hreflang_links(page),
         *md_link,
@@ -208,7 +168,7 @@ def render(page) -> str:
         '  <meta name="twitter:card" content="summary_large_image">',
         *[ld(d) for d in lds],
         "</head>",
-        "<body>",
+        '<body class="home-page">' if page["path"] in layout.HOMES else "<body>",
     ]
     crumbs = ""
     if page.get("crumbs") and len(page["crumbs"]) > 1:
@@ -223,10 +183,12 @@ def render(page) -> str:
             label = LANGS[lang]["cta"]
             cta_html = f'\n    <div class="cta"><a class="btn solid" href="{APP_STORE}">{label}</a></div>'
         fine = page.get("fine", LANGS[lang]["fine"])
-        body = f"""{nav(page)}
+        alts = page.get("alternates")
+        hub = ' class="hub"' if page.get("schema") == "CollectionPage" else ""
+        body = f"""{layout.header(page["path"], lang, alts)}
   <div class="page">
     <div class="wrap">
-<article>{crumbs}
+<article{hub}>{crumbs}
     <h1>{page['h1']}</h1>
     <div class="meta">{page['meta']}</div>
 {page['body'].strip(chr(10))}
@@ -235,7 +197,7 @@ def render(page) -> str:
 </article>
     </div>
   </div>
-{footer(page)}"""
+{layout.footer(page["path"], lang, alts)}"""
     text = "\n".join(head) + "\n" + body + "\n</body>\n</html>\n"
     return relative(page["path"], text)
 
@@ -252,6 +214,9 @@ def md_url(path: str) -> str:
 
 def md_path(path: str) -> str:
     return path[:-len(".html")] + ".md"
+
+
+SKIP = {"script", "style", "button", "nav", "header", "footer", "form", "dialog", "figure", "svg"}
 
 
 class ToMarkdown(HTMLParser):
@@ -280,7 +245,7 @@ class ToMarkdown(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        if tag in ("script", "style", "button", "nav", "footer"):
+        if tag in SKIP:
             self.skip += 1
             return
         if self.skip:
@@ -315,7 +280,7 @@ class ToMarkdown(HTMLParser):
         self.cell = True
 
     def handle_endtag(self, tag):
-        if tag in ("script", "style", "button", "nav", "footer"):
+        if tag in SKIP:
             self.skip -= 1
             return
         if self.skip:
@@ -376,10 +341,11 @@ class ToMarkdown(HTMLParser):
 
 
 def to_markdown(page, rendered: str) -> str:
-    article = re.search(r"<article>(.*)</article>", rendered, re.S)
+    article = re.search(r"<main>(.*)</main>", rendered, re.S) or re.search(r"<article[^>]*>(.*)</article>", rendered, re.S)
     fragment = article.group(1) if article else rendered
     fragment = re.sub(r'<div class="crumbs">.*?</div>', "", fragment, flags=re.S)
     fragment = re.sub(r"<!-- biz-banner:start.*?biz-banner:end -->", "", fragment, flags=re.S)
+    fragment = re.sub(r'<div class="demo".*?</div>', "", fragment, flags=re.S)
     # links in the rendered page are relative; make them absolute again
     base = url_of(page["path"])
     base = base if base.endswith("/") else base.rsplit("/", 1)[0] + "/"
@@ -434,7 +400,7 @@ def update_llms(pages, extra_md) -> None:
         if page.get("lang", "en") != "en" or not page.get("llms"):
             continue
         sections.setdefault(page["llms"], []).append(page)
-    order = ["Facts", "Compare", "Alternatives", "Models", "Use cases", "Guides", "Status explainers", "Prompt library"]
+    order = ["Facts", "Tools", "Compare", "Alternatives", "Models", "Use cases", "Guides", "Status explainers", "Prompt library"]
     lines = [LLMS_START]
     for name in order:
         if name not in sections:
@@ -485,11 +451,6 @@ def main():
     for src, label in (("index.html", "Home page"), ("blog/privateslm-is-now-omnimo.html", "privateSLM is now Omnimo")):
         page = {"path": src}
         text = (ROOT / src).read_text(encoding="utf-8")
-        if src == "index.html":
-            text = "<article>" + re.sub(r"(?s).*?<section class=\"panel hero\">", "", text)
-            text = re.sub(r'(?s)<footer>.*', "", text) + "</article>"
-            text = re.sub(r'<a class="rename-note".*?</a>', "", text, flags=re.S)
-            text = re.sub(r'<div class="(kicker|stats|stat|num|label)">', "<div>", text)
         (ROOT / md_path(src)).write_text(to_markdown(page, text), encoding="utf-8")
         extra.append((label, md_url(src)))
     added = update_sitemap(pages)
