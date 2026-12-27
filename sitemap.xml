@@ -1,909 +1,933 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.privateslm.dev/</loc>
+    <loc>https://omnimo.ai/</loc>
     <lastmod>2026-11-24</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/</loc>
+    <loc>https://omnimo.ai/blog/</loc>
     <lastmod>2026-07-07</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/architecture-gate.html</loc>
+    <loc>https://omnimo.ai/blog/architecture-gate.html</loc>
     <lastmod>2026-07-07</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/slm-weekly-1.html</loc>
+    <loc>https://omnimo.ai/blog/slm-weekly-1.html</loc>
     <lastmod>2026-07-07</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/privateslm-2-0.html</loc>
+    <loc>https://omnimo.ai/blog/privateslm-2-0.html</loc>
     <lastmod>2026-07-07</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/what-is-an-slm.html</loc>
+    <loc>https://omnimo.ai/blog/what-is-an-slm.html</loc>
     <lastmod>2026-07-07</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/apple-foundation-models.html</loc>
+    <loc>https://omnimo.ai/blog/apple-foundation-models.html</loc>
     <lastmod>2026-07-07</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/on-device-vs-cloud.html</loc>
+    <loc>https://omnimo.ai/blog/on-device-vs-cloud.html</loc>
     <lastmod>2026-07-07</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/community/</loc>
+    <loc>https://omnimo.ai/community/</loc>
     <lastmod>2026-07-07</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/pocketpal-ai-vs-privateslm.html</loc>
+    <loc>https://omnimo.ai/compare/pocketpal-ai-vs-privateslm.html</loc>
     <lastmod>2026-10-21</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/private-llm-vs-privateslm.html</loc>
+    <loc>https://omnimo.ai/compare/private-llm-vs-privateslm.html</loc>
     <lastmod>2026-10-21</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/gguf-quant-label-gap.html</loc>
+    <loc>https://omnimo.ai/blog/gguf-quant-label-gap.html</loc>
     <lastmod>2026-07-09</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/engine-version-blind-spot.html</loc>
+    <loc>https://omnimo.ai/blog/engine-version-blind-spot.html</loc>
     <lastmod>2026-07-13</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/slm-daily-2.html</loc>
+    <loc>https://omnimo.ai/blog/slm-daily-2.html</loc>
     <lastmod>2026-07-13</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/slm-diy-robotics-top5.html</loc>
+    <loc>https://omnimo.ai/blog/slm-diy-robotics-top5.html</loc>
     <lastmod>2026-07-13</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/slm-diy-robotics.html</loc>
+    <loc>https://omnimo.ai/blog/slm-diy-robotics.html</loc>
     <lastmod>2026-07-13</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/jetson-top10.html</loc>
+    <loc>https://omnimo.ai/blog/jetson-top10.html</loc>
     <lastmod>2026-07-14</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-18-bonsai-1bit-apple.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-18-bonsai-1bit-apple.html</loc>
     <lastmod>2026-07-18</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-18-slm-daily-3.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-18-slm-daily-3.html</loc>
     <lastmod>2026-07-18</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-18-strix-halo-cluster.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-18-strix-halo-cluster.html</loc>
     <lastmod>2026-07-18</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-19-dram-shortage-edge-ai.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-19-dram-shortage-edge-ai.html</loc>
     <lastmod>2026-07-19</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-20-energy-cost-of-open-models.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-20-energy-cost-of-open-models.html</loc>
     <lastmod>2026-07-20</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-20-strix-halo-home-lab.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-20-strix-halo-home-lab.html</loc>
     <lastmod>2026-07-20</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-20-xiaomi-robotics-1.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-20-xiaomi-robotics-1.html</loc>
     <lastmod>2026-07-20</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-22-tokenizer-tax.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-22-tokenizer-tax.html</loc>
     <lastmod>2026-07-22</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-23-cuda-embedding-tax.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-23-cuda-embedding-tax.html</loc>
     <lastmod>2026-07-23</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-23-rkllm-docker.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-23-rkllm-docker.html</loc>
     <lastmod>2026-07-23</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-25-pcc-two-million-trap.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-25-pcc-two-million-trap.html</loc>
     <lastmod>2026-07-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-25-slm-daily-4.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-25-slm-daily-4.html</loc>
     <lastmod>2026-07-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-27-npu-scheduling-gap.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-27-npu-scheduling-gap.html</loc>
     <lastmod>2026-07-27</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-27-slm-daily-5.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-27-slm-daily-5.html</loc>
     <lastmod>2026-07-27</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-07-30-slm-daily-6.html</loc>
+    <loc>https://omnimo.ai/blog/2026-07-30-slm-daily-6.html</loc>
     <lastmod>2026-07-30</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/nanbeige-looped-transformer-gate.html</loc>
+    <loc>https://omnimo.ai/blog/nanbeige-looped-transformer-gate.html</loc>
     <lastmod>2026-07-30</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-01-esp32-tinystories-ple.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-01-esp32-tinystories-ple.html</loc>
     <lastmod>2026-08-01</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-01-mmap-ram-gap.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-01-mmap-ram-gap.html</loc>
     <lastmod>2026-08-01</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-01-slm-daily-7.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-01-slm-daily-7.html</loc>
     <lastmod>2026-08-01</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-06-nightrun-no-os.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-06-nightrun-no-os.html</loc>
     <lastmod>2026-08-06</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-06-slm-daily-8.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-06-slm-daily-8.html</loc>
     <lastmod>2026-08-06</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-07-taalas-model-silicon.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-07-taalas-model-silicon.html</loc>
     <lastmod>2026-08-07</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-09-bonsai-jetson.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-09-bonsai-jetson.html</loc>
     <lastmod>2026-08-09</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-09-diffusion-llm-latency-myth.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-09-diffusion-llm-latency-myth.html</loc>
     <lastmod>2026-08-09</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-09-slm-daily-9.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-09-slm-daily-9.html</loc>
     <lastmod>2026-08-09</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-10-qapla-esp32-onchip-training.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-10-qapla-esp32-onchip-training.html</loc>
     <lastmod>2026-08-10</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-12-eu-ai-act-watermark-gap.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-12-eu-ai-act-watermark-gap.html</loc>
     <lastmod>2026-08-12</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-12-slm-daily-10.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-12-slm-daily-10.html</loc>
     <lastmod>2026-08-12</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-12-swiftlet-moe-streaming.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-12-swiftlet-moe-streaming.html</loc>
     <lastmod>2026-08-12</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-13-muse-glimmer-dragonwing.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-13-muse-glimmer-dragonwing.html</loc>
     <lastmod>2026-08-13</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-13-slm-daily-11.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-13-slm-daily-11.html</loc>
     <lastmod>2026-08-13</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-13-thermal-cliff.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-13-thermal-cliff.html</loc>
     <lastmod>2026-08-13</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-14-nanomind-s3-esp32.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-14-nanomind-s3-esp32.html</loc>
     <lastmod>2026-08-14</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-14-torchwright-zero-training-transformer.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-14-torchwright-zero-training-transformer.html</loc>
     <lastmod>2026-08-14</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-15-multilingual-quantization-tax.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-15-multilingual-quantization-tax.html</loc>
     <lastmod>2026-08-15</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-15-slm-daily-12.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-15-slm-daily-12.html</loc>
     <lastmod>2026-08-15</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-16-prompt-cache-session-bleed.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-16-prompt-cache-session-bleed.html</loc>
     <lastmod>2026-08-16</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-17-hf-download-adoption-gap.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-17-hf-download-adoption-gap.html</loc>
     <lastmod>2026-08-17</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-17-slm-daily-13.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-17-slm-daily-13.html</loc>
     <lastmod>2026-08-17</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-18-needle2-esp32.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-18-needle2-esp32.html</loc>
     <lastmod>2026-08-18</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-18-quantization-scale-tax.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-18-quantization-scale-tax.html</loc>
     <lastmod>2026-08-18</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-18-slm-daily-14.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-18-slm-daily-14.html</loc>
     <lastmod>2026-08-18</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-19-unihiker-m10-ram-ladder.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-19-unihiker-m10-ram-ladder.html</loc>
     <lastmod>2026-08-19</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-21-slm-daily-15.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-21-slm-daily-15.html</loc>
     <lastmod>2026-08-21</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-22-int4-kernel-tax.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-22-int4-kernel-tax.html</loc>
     <lastmod>2026-08-22</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-22-slm-daily-16.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-22-slm-daily-16.html</loc>
     <lastmod>2026-08-22</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-27-hallucination-tie-benchmark.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-27-hallucination-tie-benchmark.html</loc>
     <lastmod>2026-08-27</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/2026-08-27-slm-daily-17.html</loc>
+    <loc>https://omnimo.ai/blog/2026-08-27-slm-daily-17.html</loc>
     <lastmod>2026-08-27</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/how-much-ram-local-llm-mac.html</loc>
+    <loc>https://omnimo.ai/blog/how-much-ram-local-llm-mac.html</loc>
     <lastmod>2026-10-12</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/local-llm-speed-m5-macbook-air.html</loc>
+    <loc>https://omnimo.ai/blog/local-llm-speed-m5-macbook-air.html</loc>
     <lastmod>2026-10-12</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/blog/mac-mini-local-ai.html</loc>
+    <loc>https://omnimo.ai/blog/mac-mini-local-ai.html</loc>
     <lastmod>2026-10-12</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/offline-ai-chat-iphone.html</loc>
+    <loc>https://omnimo.ai/compare/offline-ai-chat-iphone.html</loc>
     <lastmod>2026-10-21</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/private-llm-alternatives.html</loc>
+    <loc>https://omnimo.ai/compare/private-llm-alternatives.html</loc>
     <lastmod>2026-10-21</lastmod>
   </url>
-  <url><loc>https://www.privateslm.dev/privacy.html</loc></url>
-  <url><loc>https://www.privateslm.dev/support.html</loc></url>
+  <url><loc>https://omnimo.ai/privacy.html</loc></url>
+  <url><loc>https://omnimo.ai/support.html</loc></url>
   <url>
-    <loc>https://www.privateslm.dev/blog/privateslm-is-now-omnimo.html</loc>
+    <loc>https://omnimo.ai/blog/privateslm-is-now-omnimo.html</loc>
     <lastmod>2026-11-24</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/facts.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <loc>https://omnimo.ai/facts.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/best/ai-chat-apps-iphone-2026.html</loc>
+    <loc>https://omnimo.ai/best/ai-chat-apps-iphone-2026.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/guides/apple-intelligence-with-gpt-claude-gemini.html</loc>
+    <loc>https://omnimo.ai/guides/apple-intelligence-with-gpt-claude-gemini.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/guides/free-offline-ai-iphone.html</loc>
+    <loc>https://omnimo.ai/guides/free-offline-ai-iphone.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/</loc>
+    <loc>https://omnimo.ai/compare/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/alternatives/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <loc>https://omnimo.ai/alternatives/</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/omnimo-vs-chatgpt.html</loc>
+    <loc>https://omnimo.ai/compare/omnimo-vs-chatgpt.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/omnimo-vs-perplexity.html</loc>
+    <loc>https://omnimo.ai/compare/omnimo-vs-perplexity.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/omnimo-vs-poe.html</loc>
+    <loc>https://omnimo.ai/compare/omnimo-vs-poe.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/omnimo-vs-chaton.html</loc>
+    <loc>https://omnimo.ai/compare/omnimo-vs-chaton.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/omnimo-vs-genie.html</loc>
+    <loc>https://omnimo.ai/compare/omnimo-vs-genie.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/omnimo-vs-nova.html</loc>
+    <loc>https://omnimo.ai/compare/omnimo-vs-nova.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/omnimo-vs-chatnow.html</loc>
+    <loc>https://omnimo.ai/compare/omnimo-vs-chatnow.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/omnimo-vs-fello-ai.html</loc>
+    <loc>https://omnimo.ai/compare/omnimo-vs-fello-ai.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/omnimo-vs-allchat.html</loc>
+    <loc>https://omnimo.ai/compare/omnimo-vs-allchat.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/compare/omnimo-vs-typingmind.html</loc>
+    <loc>https://omnimo.ai/compare/omnimo-vs-typingmind.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/alternatives/chatgpt-plus.html</loc>
+    <loc>https://omnimo.ai/alternatives/chatgpt-plus.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/alternatives/poe.html</loc>
+    <loc>https://omnimo.ai/alternatives/poe.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/alternatives/chaton.html</loc>
+    <loc>https://omnimo.ai/alternatives/chaton.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/alternatives/claude-app.html</loc>
+    <loc>https://omnimo.ai/alternatives/claude-app.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/alternatives/private-llm.html</loc>
+    <loc>https://omnimo.ai/alternatives/private-llm.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/</loc>
+    <loc>https://omnimo.ai/models/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/apple-intelligence.html</loc>
+    <loc>https://omnimo.ai/models/apple-intelligence.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/gpt-6.html</loc>
+    <loc>https://omnimo.ai/models/gpt-6.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/claude-haiku.html</loc>
+    <loc>https://omnimo.ai/models/claude-haiku.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/claude-sonnet.html</loc>
+    <loc>https://omnimo.ai/models/claude-sonnet.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/claude-opus.html</loc>
+    <loc>https://omnimo.ai/models/claude-opus.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/claude-fable.html</loc>
+    <loc>https://omnimo.ai/models/claude-fable.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/gemini.html</loc>
+    <loc>https://omnimo.ai/models/gemini.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/grok.html</loc>
+    <loc>https://omnimo.ai/models/grok.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/deepseek.html</loc>
+    <loc>https://omnimo.ai/models/deepseek.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/kimi.html</loc>
+    <loc>https://omnimo.ai/models/kimi.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/qwen.html</loc>
+    <loc>https://omnimo.ai/models/qwen.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/glm.html</loc>
+    <loc>https://omnimo.ai/models/glm.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/minimax.html</loc>
+    <loc>https://omnimo.ai/models/minimax.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/mistral.html</loc>
+    <loc>https://omnimo.ai/models/mistral.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/llama.html</loc>
+    <loc>https://omnimo.ai/models/llama.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/mimo.html</loc>
+    <loc>https://omnimo.ai/models/mimo.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/claude-vs-gpt-6.html</loc>
+    <loc>https://omnimo.ai/models/claude-vs-gpt-6.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/gemini-vs-claude.html</loc>
+    <loc>https://omnimo.ai/models/gemini-vs-claude.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/models/gpt-6-sol-vs-luna.html</loc>
+    <loc>https://omnimo.ai/models/gpt-6-sol-vs-luna.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/use-cases/</loc>
+    <loc>https://omnimo.ai/use-cases/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/use-cases/summarize-pdf.html</loc>
+    <loc>https://omnimo.ai/use-cases/summarize-pdf.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/use-cases/homework.html</loc>
+    <loc>https://omnimo.ai/use-cases/homework.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/use-cases/translate.html</loc>
+    <loc>https://omnimo.ai/use-cases/translate.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/use-cases/email.html</loc>
+    <loc>https://omnimo.ai/use-cases/email.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/use-cases/photo-questions.html</loc>
+    <loc>https://omnimo.ai/use-cases/photo-questions.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/use-cases/image-generator.html</loc>
+    <loc>https://omnimo.ai/use-cases/image-generator.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/status/</loc>
+    <loc>https://omnimo.ai/status/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/status/is-chatgpt-down.html</loc>
+    <loc>https://omnimo.ai/status/is-chatgpt-down.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/status/is-claude-down.html</loc>
+    <loc>https://omnimo.ai/status/is-claude-down.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/status/is-gemini-down.html</loc>
+    <loc>https://omnimo.ai/status/is-gemini-down.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/</loc>
+    <loc>https://omnimo.ai/prompts/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/writing/</loc>
+    <loc>https://omnimo.ai/prompts/writing/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/writing/rewrite-clearer.html</loc>
+    <loc>https://omnimo.ai/prompts/writing/rewrite-clearer.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/writing/shorten-text.html</loc>
+    <loc>https://omnimo.ai/prompts/writing/shorten-text.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/writing/proofread.html</loc>
+    <loc>https://omnimo.ai/prompts/writing/proofread.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/writing/cover-letter.html</loc>
+    <loc>https://omnimo.ai/prompts/writing/cover-letter.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/writing/social-post.html</loc>
+    <loc>https://omnimo.ai/prompts/writing/social-post.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/writing/blog-outline.html</loc>
+    <loc>https://omnimo.ai/prompts/writing/blog-outline.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/writing/toast-speech.html</loc>
+    <loc>https://omnimo.ai/prompts/writing/toast-speech.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/writing/product-description.html</loc>
+    <loc>https://omnimo.ai/prompts/writing/product-description.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/email/</loc>
+    <loc>https://omnimo.ai/prompts/email/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/email/polite-decline.html</loc>
+    <loc>https://omnimo.ai/prompts/email/polite-decline.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/email/follow-up.html</loc>
+    <loc>https://omnimo.ai/prompts/email/follow-up.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/email/reply-to-complaint.html</loc>
+    <loc>https://omnimo.ai/prompts/email/reply-to-complaint.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/email/ask-for-raise.html</loc>
+    <loc>https://omnimo.ai/prompts/email/ask-for-raise.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/email/intro-email.html</loc>
+    <loc>https://omnimo.ai/prompts/email/intro-email.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/email/apology-email.html</loc>
+    <loc>https://omnimo.ai/prompts/email/apology-email.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/email/meeting-request.html</loc>
+    <loc>https://omnimo.ai/prompts/email/meeting-request.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/email/thank-you-note.html</loc>
+    <loc>https://omnimo.ai/prompts/email/thank-you-note.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/study/</loc>
+    <loc>https://omnimo.ai/prompts/study/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/study/explain-step-by-step.html</loc>
+    <loc>https://omnimo.ai/prompts/study/explain-step-by-step.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/study/quiz-me.html</loc>
+    <loc>https://omnimo.ai/prompts/study/quiz-me.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/study/explain-like-im-12.html</loc>
+    <loc>https://omnimo.ai/prompts/study/explain-like-im-12.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/study/flashcards.html</loc>
+    <loc>https://omnimo.ai/prompts/study/flashcards.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/study/essay-feedback.html</loc>
+    <loc>https://omnimo.ai/prompts/study/essay-feedback.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/study/study-plan.html</loc>
+    <loc>https://omnimo.ai/prompts/study/study-plan.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/study/summarize-chapter.html</loc>
+    <loc>https://omnimo.ai/prompts/study/summarize-chapter.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/study/check-my-answer.html</loc>
+    <loc>https://omnimo.ai/prompts/study/check-my-answer.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/documents/</loc>
+    <loc>https://omnimo.ai/prompts/documents/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/documents/summarize-document.html</loc>
+    <loc>https://omnimo.ai/prompts/documents/summarize-document.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/documents/contract-red-flags.html</loc>
+    <loc>https://omnimo.ai/prompts/documents/contract-red-flags.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/documents/extract-dates.html</loc>
+    <loc>https://omnimo.ai/prompts/documents/extract-dates.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/documents/spreadsheet-insights.html</loc>
+    <loc>https://omnimo.ai/prompts/documents/spreadsheet-insights.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/documents/action-items.html</loc>
+    <loc>https://omnimo.ai/prompts/documents/action-items.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/documents/explain-a-bill.html</loc>
+    <loc>https://omnimo.ai/prompts/documents/explain-a-bill.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/documents/plain-language.html</loc>
+    <loc>https://omnimo.ai/prompts/documents/plain-language.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/documents/slide-deck-summary.html</loc>
+    <loc>https://omnimo.ai/prompts/documents/slide-deck-summary.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/photos/</loc>
+    <loc>https://omnimo.ai/prompts/photos/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/photos/what-is-this.html</loc>
+    <loc>https://omnimo.ai/prompts/photos/what-is-this.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/photos/fix-it.html</loc>
+    <loc>https://omnimo.ai/prompts/photos/fix-it.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/photos/read-label.html</loc>
+    <loc>https://omnimo.ai/prompts/photos/read-label.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/photos/identify-plant.html</loc>
+    <loc>https://omnimo.ai/prompts/photos/identify-plant.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/photos/fridge-recipe.html</loc>
+    <loc>https://omnimo.ai/prompts/photos/fridge-recipe.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/photos/explain-chart.html</loc>
+    <loc>https://omnimo.ai/prompts/photos/explain-chart.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/photos/handwriting-to-text.html</loc>
+    <loc>https://omnimo.ai/prompts/photos/handwriting-to-text.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/photos/error-on-screen.html</loc>
+    <loc>https://omnimo.ai/prompts/photos/error-on-screen.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/language/</loc>
+    <loc>https://omnimo.ai/prompts/language/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/language/translate-keep-tone.html</loc>
+    <loc>https://omnimo.ai/prompts/language/translate-keep-tone.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/language/translate-photo.html</loc>
+    <loc>https://omnimo.ai/prompts/language/translate-photo.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/language/practice-conversation.html</loc>
+    <loc>https://omnimo.ai/prompts/language/practice-conversation.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/language/correct-my-grammar.html</loc>
+    <loc>https://omnimo.ai/prompts/language/correct-my-grammar.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/language/explain-idiom.html</loc>
+    <loc>https://omnimo.ai/prompts/language/explain-idiom.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/language/vocabulary-list.html</loc>
+    <loc>https://omnimo.ai/prompts/language/vocabulary-list.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/language/formal-informal.html</loc>
+    <loc>https://omnimo.ai/prompts/language/formal-informal.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/language/phrasebook-trip.html</loc>
+    <loc>https://omnimo.ai/prompts/language/phrasebook-trip.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/work/</loc>
+    <loc>https://omnimo.ai/prompts/work/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/work/meeting-agenda.html</loc>
+    <loc>https://omnimo.ai/prompts/work/meeting-agenda.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/work/project-plan.html</loc>
+    <loc>https://omnimo.ai/prompts/work/project-plan.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/work/pros-and-cons.html</loc>
+    <loc>https://omnimo.ai/prompts/work/pros-and-cons.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/work/brainstorm-names.html</loc>
+    <loc>https://omnimo.ai/prompts/work/brainstorm-names.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/work/decision-matrix.html</loc>
+    <loc>https://omnimo.ai/prompts/work/decision-matrix.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/work/explain-code.html</loc>
+    <loc>https://omnimo.ai/prompts/work/explain-code.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/work/write-spreadsheet-formula.html</loc>
+    <loc>https://omnimo.ai/prompts/work/write-spreadsheet-formula.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/work/job-interview-practice.html</loc>
+    <loc>https://omnimo.ai/prompts/work/job-interview-practice.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/images/</loc>
+    <loc>https://omnimo.ai/prompts/images/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/images/product-photo.html</loc>
+    <loc>https://omnimo.ai/prompts/images/product-photo.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/images/illustration-style.html</loc>
+    <loc>https://omnimo.ai/prompts/images/illustration-style.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/images/logo-ideas.html</loc>
+    <loc>https://omnimo.ai/prompts/images/logo-ideas.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/images/birthday-card.html</loc>
+    <loc>https://omnimo.ai/prompts/images/birthday-card.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/images/social-banner.html</loc>
+    <loc>https://omnimo.ai/prompts/images/social-banner.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/images/app-icon.html</loc>
+    <loc>https://omnimo.ai/prompts/images/app-icon.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/images/poster.html</loc>
+    <loc>https://omnimo.ai/prompts/images/poster.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/prompts/images/photo-to-style.html</loc>
+    <loc>https://omnimo.ai/prompts/images/photo-to-style.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/es/</loc>
+    <loc>https://omnimo.ai/es/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/es/compare/omnimo-vs-chatgpt.html</loc>
+    <loc>https://omnimo.ai/es/compare/omnimo-vs-chatgpt.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/es/compare/omnimo-vs-perplexity.html</loc>
+    <loc>https://omnimo.ai/es/compare/omnimo-vs-perplexity.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/es/compare/omnimo-vs-poe.html</loc>
+    <loc>https://omnimo.ai/es/compare/omnimo-vs-poe.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/es/compare/omnimo-vs-chaton.html</loc>
+    <loc>https://omnimo.ai/es/compare/omnimo-vs-chaton.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/es/compare/omnimo-vs-genie.html</loc>
+    <loc>https://omnimo.ai/es/compare/omnimo-vs-genie.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/de/</loc>
+    <loc>https://omnimo.ai/de/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/de/compare/omnimo-vs-chatgpt.html</loc>
+    <loc>https://omnimo.ai/de/compare/omnimo-vs-chatgpt.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/de/compare/omnimo-vs-perplexity.html</loc>
+    <loc>https://omnimo.ai/de/compare/omnimo-vs-perplexity.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/de/compare/omnimo-vs-poe.html</loc>
+    <loc>https://omnimo.ai/de/compare/omnimo-vs-poe.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/de/compare/omnimo-vs-chaton.html</loc>
+    <loc>https://omnimo.ai/de/compare/omnimo-vs-chaton.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/de/compare/omnimo-vs-genie.html</loc>
+    <loc>https://omnimo.ai/de/compare/omnimo-vs-genie.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/fr/</loc>
+    <loc>https://omnimo.ai/fr/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/fr/compare/omnimo-vs-chatgpt.html</loc>
+    <loc>https://omnimo.ai/fr/compare/omnimo-vs-chatgpt.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/fr/compare/omnimo-vs-perplexity.html</loc>
+    <loc>https://omnimo.ai/fr/compare/omnimo-vs-perplexity.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/fr/compare/omnimo-vs-poe.html</loc>
+    <loc>https://omnimo.ai/fr/compare/omnimo-vs-poe.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/fr/compare/omnimo-vs-chaton.html</loc>
+    <loc>https://omnimo.ai/fr/compare/omnimo-vs-chaton.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/fr/compare/omnimo-vs-genie.html</loc>
+    <loc>https://omnimo.ai/fr/compare/omnimo-vs-genie.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/pt-br/</loc>
+    <loc>https://omnimo.ai/pt-br/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/pt-br/compare/omnimo-vs-chatgpt.html</loc>
+    <loc>https://omnimo.ai/pt-br/compare/omnimo-vs-chatgpt.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/pt-br/compare/omnimo-vs-perplexity.html</loc>
+    <loc>https://omnimo.ai/pt-br/compare/omnimo-vs-perplexity.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/pt-br/compare/omnimo-vs-poe.html</loc>
+    <loc>https://omnimo.ai/pt-br/compare/omnimo-vs-poe.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/pt-br/compare/omnimo-vs-chaton.html</loc>
+    <loc>https://omnimo.ai/pt-br/compare/omnimo-vs-chaton.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/pt-br/compare/omnimo-vs-genie.html</loc>
+    <loc>https://omnimo.ai/pt-br/compare/omnimo-vs-genie.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/ja/</loc>
+    <loc>https://omnimo.ai/ja/</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/ja/compare/omnimo-vs-chatgpt.html</loc>
+    <loc>https://omnimo.ai/ja/compare/omnimo-vs-chatgpt.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/ja/compare/omnimo-vs-perplexity.html</loc>
+    <loc>https://omnimo.ai/ja/compare/omnimo-vs-perplexity.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/ja/compare/omnimo-vs-poe.html</loc>
+    <loc>https://omnimo.ai/ja/compare/omnimo-vs-poe.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/ja/compare/omnimo-vs-chaton.html</loc>
+    <loc>https://omnimo.ai/ja/compare/omnimo-vs-chaton.html</loc>
     <lastmod>2026-11-25</lastmod>
   </url>
   <url>
-    <loc>https://www.privateslm.dev/ja/compare/omnimo-vs-genie.html</loc>
+    <loc>https://omnimo.ai/ja/compare/omnimo-vs-genie.html</loc>
     <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://omnimo.ai/compare/omnimo-vs-genspark.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://omnimo.ai/compare/omnimo-vs-manus.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://omnimo.ai/alternatives/genspark.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://omnimo.ai/alternatives/manus.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://omnimo.ai/use-cases/presentations.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://omnimo.ai/use-cases/meeting-notes.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>

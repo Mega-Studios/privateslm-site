@@ -20,7 +20,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse, unquote
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://www.privateslm.dev"
+SITE = "https://omnimo.ai"
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 SKIP_DIRS = {".git", "node_modules", "bench"}
 # privateSLM-era pages kept as an archive; their FAQ markup is not checked against the text.
@@ -109,6 +109,8 @@ def redirects():
     data = json.loads((ROOT / "vercel.json").read_text())
     out = []
     for r in data.get("redirects", []):
+        if "has" in r:  # the old domain's rule: it never matches on this one
+            continue
         src = r["source"]
         pattern = "^" + re.escape(src).replace(re.escape(":path*"), ".*") + "$"
         out.append((re.compile(pattern), r["destination"]))
@@ -195,7 +197,7 @@ def main():
             if href.startswith(("mailto:", "javascript:", "tel:")):
                 continue
             url = urlparse(urljoin(base, href))
-            if url.netloc and url.netloc != "www.privateslm.dev":
+            if url.netloc and url.netloc != "omnimo.ai":
                 continue
             checked_links += 1
             target = resolve(url.path) if url.path else path
@@ -232,7 +234,7 @@ def main():
                 problems.append((path.relative_to(ROOT).as_posix(), [f"hreflang {code} -> {href} does not link back"]))
 
     # llms.txt links on this site
-    for url in re.findall(r"https://www\.privateslm\.dev[^\s)]*", (ROOT / "llms.txt").read_text()):
+    for url in re.findall(r"https://omnimo\.ai[^\s)]*", (ROOT / "llms.txt").read_text()):
         if resolve(urlparse(url).path) is None:
             problems.append(("llms.txt", [f"broken link: {url}"]))
 

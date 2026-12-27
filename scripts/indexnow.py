@@ -19,13 +19,13 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-HOST = "www.privateslm.dev"
+HOST = "omnimo.ai"
 KEY = "b554a11595e2c5a99c976126fb9e55bb"
 ORIGIN = f"https://{HOST}"
 
 
 def fetch(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": "privateslm-indexnow"})
+    req = urllib.request.Request(url, headers={"User-Agent": "omnimo-indexnow"})
     with urllib.request.urlopen(req, timeout=30) as res:
         return res.read().decode("utf-8")
 

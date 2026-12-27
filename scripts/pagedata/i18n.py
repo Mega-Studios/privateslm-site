@@ -53,7 +53,7 @@ def software_ld(code, home_ld, text):
     data = copy.deepcopy(home_ld)
     data["description"] = text
     data["inLanguage"] = LANGS[code]["code"]
-    data["url"] = f"https://www.privateslm.dev/{LANGS[code]['dir']}/"
+    data["url"] = f"https://omnimo.ai/{LANGS[code]['dir']}/"
     data.pop("featureList", None)
     for offer in data.get("offers", []):
         offer.pop("description", None)

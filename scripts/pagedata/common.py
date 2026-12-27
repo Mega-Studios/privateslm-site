@@ -7,7 +7,11 @@ gateway/src/comparison.ts. Message counts are not given as numbers ("a few a day
 "hundreds a day"), as in the App Store listing: they change with a gateway deploy.
 """
 
-SITE = "https://www.privateslm.dev"
+SITE = "https://omnimo.ai"
+# The day Omnimo's own facts, and the pages that carry their own date, were last checked.
+CHECKED = "2026-12-27"
+CHECKED_TEXT = "December 27, 2026"
+VERSION = "2.8.0"
 UPDATED = "2026-11-25"
 UPDATED_TEXT = "November 25, 2026"
 APP_STORE = "https://apps.apple.com/app/id6504996891"

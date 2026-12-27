@@ -6,7 +6,7 @@ import json
 import re
 from pathlib import Path
 
-from .common import (UPDATED, UPDATED_TEXT, APP_STORE, FREE_MODELS, FAMILIES, PRICE_LINE, CREDITS_LINE,
+from .common import (UPDATED, UPDATED_TEXT, CHECKED, CHECKED_TEXT, VERSION, APP_STORE, FREE_MODELS, FAMILIES, PRICE_LINE, CREDITS_LINE,
                      table, ul, p, h2, ext)
 from .competitors import APPS, READ, store
 from .models import CATALOG, MAKERS
@@ -233,11 +233,11 @@ def facts_page():
     flag = [m[1] for m in CATALOG if m[3] == "premium"]
     body = "\n".join([
         p(f"One page with the facts about Omnimo, for journalists, reviewers and AI assistants. Checked against the app "
-          f"(version 2.7.4) and its App Store listing on {UPDATED_TEXT}. If anything elsewhere disagrees with this "
+          f"(version {VERSION}) and its App Store listing on {CHECKED_TEXT}. If anything elsewhere disagrees with this "
           'page, this page is the newer one. A plain-text copy is at <a href="/facts.md">/facts.md</a>.'),
         h2("The app"),
         table(["", ""], [
-            ["Name", "Omnimo: AI Chat &amp; Assistant"],
+            ["Name", "Omnimo: AI Chat, Image &amp; Video"],
             ["App Store", f'<a href="{APP_STORE}">apps.apple.com/app/id6504996891</a> (id 6504996891), one app for '
                           "iPhone, iPad and Mac"],
             ["Formerly", "privateSLM, an offline chat app with downloadable open models. Renamed Omnimo in October "
@@ -246,7 +246,7 @@ def facts_page():
             ["Category", "AI chat (App Store: Utilities)"],
             ["Devices", "iPhone and iPad with iOS or iPadOS 17 or later, Mac with macOS 14 or later"],
             ["Languages", "46"],
-            ["Website", "www.privateslm.dev (the domain keeps the old name)"],
+            ["Website", "omnimo.ai (until December 2026: www.privateslm.dev, which forwards here)"],
             ["Contact", '<a href="/support.html">Support</a> · team@getmegabrain.com'],
         ]),
         h2("Models"),
@@ -282,7 +282,13 @@ def facts_page():
             "Usage statistics help improve the app and can be turned off in Settings.",
             'Policy: <a href="/privacy.html">privacy policy</a>.']),
         h2("Features"),
-        ul(["Photos the model can see", "Documents: PDF, Word, Excel, PowerPoint, Pages and scans, read on the device",
+        ul(["Save any answer as a file: PDF, Word, Excel or PowerPoint, on the free plan too",
+            "Presentations from a topic or a document, saved for PowerPoint or Keynote",
+            "Meeting notes: record a meeting or add an audio file; a transcript, then a summary, decisions and "
+            "action items",
+            "Deep research (Pro): a thorough web search written up as a report with sources",
+            "Document templates: résumé, cover letter, business letter, report, meeting agenda, proposal",
+            "Photos the model can see", "Documents: PDF, Word, Excel, PowerPoint, Pages and scans, read on the device",
             "Ask Web: answers with sources", "Image and video generation, photo filters",
             "Your own assistants and the tone of replies", "Voice input and spoken answers", "Chat history",
             "Siri and Shortcuts: Ask, Summarize, Rephrase, Translate, on the device", "A Home Screen widget"]),
@@ -291,6 +297,9 @@ def facts_page():
           "Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi; model names belong to their owners."),
         h2("Changes"),
         table(["Date", "What changed"], [
+            ["2026-12-27", "The site moved to omnimo.ai."],
+            ["2026-11-30", "Version 2.8: answers saved as PDF, Word, Excel and PowerPoint files, presentations, "
+                           "meeting notes, deep research (Pro), document templates."],
             ["2026-11-25", "This fact sheet published."],
             ["2026-11-18", "Lower prices in 115 storefronts, by purchasing power (the US price is unchanged)."],
             ["2026-11", "Version 2.7: photos in chat, Ask Web, image and video generation, photo filters, credit packs."],
@@ -300,9 +309,9 @@ def facts_page():
     return {
         "path": "facts.html", "title": "Omnimo fact sheet: models, prices, limits and privacy",
         "description": "The facts about Omnimo (formerly privateSLM) in one place: the app, every model, free and Pro, "
-                       "US prices, credits, devices and privacy. Checked " + UPDATED_TEXT + ".",
-        "h1": "Omnimo fact sheet", "meta": f"Checked {UPDATED_TEXT} · Omnimo 2.7.4", "schema": "WebPage",
-        "body": body, "md": True, "llms": "Facts", "updated": UPDATED,
+                       "US prices, credits, devices and privacy. Checked " + CHECKED_TEXT + ".",
+        "h1": "Omnimo fact sheet", "meta": f"Checked {CHECKED_TEXT} · Omnimo {VERSION}", "schema": "WebPage",
+        "body": body, "md": True, "llms": "Facts", "updated": CHECKED,
         "extra_ld": [home_software_ld()],
         "crumbs": [("Omnimo", "index.html"), ("Fact sheet", "facts.html")],
     }

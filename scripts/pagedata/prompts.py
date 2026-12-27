@@ -370,7 +370,7 @@ def category_page(cat, label, blurb):
         "body": p(blurb + " Copy one, fill in the [brackets] and send.") + "\n" + cards(items),
         "crumbs": [("Omnimo", "index.html"), ("Prompts", "prompts/index.html"), (label, f"prompts/{cat}/index.html")],
         "extra_ld": [{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
-            {"@type": "ListItem", "position": i, "name": s[1], "url": f"https://www.privateslm.dev/prompts/{cat}/{s[0]}.html"}
+            {"@type": "ListItem", "position": i, "name": s[1], "url": f"https://omnimo.ai/prompts/{cat}/{s[0]}.html"}
             for i, s in enumerate(PROMPTS[cat], start=1)]}],
     }
 
