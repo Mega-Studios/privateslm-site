@@ -475,7 +475,6 @@ def main():
         rendered = render(page)
         # what promo.apply() will leave in the file, so an unchanged page is not rewritten
         rendered = promo.site_js(rendered, page["path"])
-        rendered = promo.place(rendered, "biz-bar", promo.BAR, after="<body>")
         if not out.exists() or out.read_text(encoding="utf-8") != rendered:
             out.write_text(rendered, encoding="utf-8")
             written += 1

@@ -22,9 +22,9 @@ describes it: change both together.
 
 ## MegaBrain promotion
 
-Every page carries an orange bar across the top ("For business · MegaBrain — Private AI
-for your business") that stays in view while the page scrolls, and every blog post ends
-with a banner in the same colour. Both come from `scripts/promo.py`:
+Every blog post ends with an orange banner for MegaBrain. The bar that ran across the top
+of every page was taken off on 27 December 2026, on the owner's word: the site sends people
+to the App Store. The banner comes from `scripts/promo.py`:
 
 ```
 python3 scripts/promo.py
@@ -33,10 +33,8 @@ python3 scripts/promo.py
 The same script puts Safari's Smart App Banner for Omnimo
 (`<meta name="apple-itunes-app" content="app-id=6504996891">`) in the `<head>` of every
 page. It is idempotent, and `gen_blog_meta.py` calls it when it finishes, so new pages
-get all of it without a separate step. `privacy.html` and `support.html` get the Smart
-App Banner but no MegaBrain bar. The wording and
-the link are in that script; the colours are in `assets/style.css` under "MegaBrain
-promotion". A hand-written page needs nothing but `<body>` on its own line.
+get all of it without a separate step. The wording and the link are in
+that script; the colours are in `assets/style.css` under "MegaBrain promotion".
 
 ## Blog posts (SEO)
 
