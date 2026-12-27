@@ -28,56 +28,39 @@ FINE_EN = ("Model and app names belong to their owners. Omnimo is an independent
            "with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta "
            "or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.")
 
-EN_NAV = [("Models", "/models/"), ("Compare", "/compare/"), ("Prompts", "/prompts/"),
-          ("Blog", "/blog/"), ("App Store", APP_STORE)]
-EN_FOOTER = [("Home", "/"), ("Facts", "/facts.html"), ("Models", "/models/"), ("Compare", "/compare/"),
-             ("Alternatives", "/alternatives/"), ("Use cases", "/use-cases/"), ("Prompts", "/prompts/"),
-             ("Status", "/status/"), ("Blog", "/blog/"), ("Support", "/support.html"),
-             ("Privacy", "/privacy.html"), ("App Store", APP_STORE)]
 
-
-def _intl(code, name, og, directory, compare, support, cta, faq, fine, home_label, english):
-    return {
-        "code": code, "name": name, "og": og, "dir": directory, "home": f"/{directory}/",
-        "nav": [(compare, f"/{directory}/#compare"), (support, "/support.html"), ("App Store", APP_STORE)],
-        "footer": [(home_label, f"/{directory}/"), (english, "/"), (support, "/support.html"),
-                   ("Privacy", "/privacy.html"), ("App Store", APP_STORE)],
-        "cta": cta, "faq": faq, "fine": fine,
-    }
+def _intl(code, name, og, directory, cta, faq, fine):
+    """The words of a translated page; the menus' words are in layout.py."""
+    return {"code": code, "name": name, "og": og, "dir": directory, "home": f"/{directory}/",
+            "cta": cta, "faq": faq, "fine": fine}
 
 
 LANGS = {
-    "en": {"code": "en", "name": "English", "og": "en_US", "dir": "", "home": "/", "nav": EN_NAV,
-           "footer": EN_FOOTER, "cta": "Get Omnimo — free", "faq": "Questions", "fine": FINE_EN},
-    "es": _intl("es", "Español", "es_ES", "es", "Comparativas", "Soporte", "Descarga Omnimo gratis",
+    "en": {"code": "en", "name": "English", "og": "en_US", "dir": "", "home": "/",
+           "cta": "Get Omnimo — free", "faq": "Questions", "fine": FINE_EN},
+    "es": _intl("es", "Español", "es_ES", "es", "Descarga Omnimo gratis",
                 "Preguntas",
                 "Los nombres de modelos y apps pertenecen a sus dueños. Omnimo es una app independiente y no está "
                 "afiliada a OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu ni MiniMax, ni a las "
-                "demás apps que se mencionan. La IA puede equivocarse; comprueba las respuestas importantes.",
-                "Inicio", "English"),
-    "de": _intl("de", "Deutsch", "de_DE", "de", "Vergleiche", "Support", "Omnimo kostenlos laden",
+                "demás apps que se mencionan. La IA puede equivocarse; comprueba las respuestas importantes."),
+    "de": _intl("de", "Deutsch", "de_DE", "de", "Omnimo kostenlos laden",
                 "Fragen",
                 "Modell- und App-Namen gehören ihren Inhabern. Omnimo ist eine unabhängige App und nicht mit OpenAI, "
                 "Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu oder MiniMax verbunden, auch nicht mit "
-                "den anderen hier genannten Apps. KI kann Fehler machen; prüfe wichtige Antworten.",
-                "Start", "English"),
-    "fr": _intl("fr", "Français", "fr_FR", "fr", "Comparatifs", "Assistance", "Télécharger Omnimo gratuitement",
+                "den anderen hier genannten Apps. KI kann Fehler machen; prüfe wichtige Antworten."),
+    "fr": _intl("fr", "Français", "fr_FR", "fr", "Télécharger Omnimo gratuitement",
                 "Questions",
                 "Les noms des modèles et des apps appartiennent à leurs propriétaires. Omnimo est une app "
                 "indépendante, sans lien avec OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu "
-                "ou MiniMax, ni avec les autres apps citées. L’IA peut se tromper ; vérifiez les réponses importantes.",
-                "Accueil", "English"),
-    "pt-BR": _intl("pt-BR", "Português (Brasil)", "pt_BR", "pt-br", "Comparações", "Suporte",
-                   "Baixe o Omnimo grátis", "Perguntas",
+                "ou MiniMax, ni avec les autres apps citées. L’IA peut se tromper ; vérifiez les réponses importantes."),
+    "pt-BR": _intl("pt-BR", "Português (Brasil)", "pt_BR", "pt-br", "Baixe o Omnimo grátis", "Perguntas",
                    "Os nomes de modelos e apps pertencem aos seus donos. O Omnimo é um app independente, sem vínculo "
                    "com OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu ou MiniMax, nem com os "
-                   "outros apps citados. A IA pode errar; confira as respostas importantes.",
-                   "Início", "English"),
-    "ja": _intl("ja", "日本語", "ja_JP", "ja", "比較", "サポート", "Omnimoを無料で入手", "よくある質問",
+                   "outros apps citados. A IA pode errar; confira as respostas importantes."),
+    "ja": _intl("ja", "日本語", "ja_JP", "ja", "Omnimoを無料で入手", "よくある質問",
                 "モデル名とアプリ名は各所有者に帰属します。OmnimoはOpenAI、Anthropic、Google、xAI、DeepSeek、Moonshot、"
                 "Alibaba、Zhipu、MiniMax、およびここで挙げた他のアプリとは提携していない独立したアプリです。"
-                "AIは間違えることがあります。重要な回答は確認してください。",
-                "ホーム", "English"),
+                "AIは間違えることがあります。重要な回答は確認してください。"),
 }
 
 

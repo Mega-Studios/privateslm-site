@@ -13,6 +13,19 @@ builds read `models.json` there, which is served on both domains and not forward
 GitHub Pages still serves a copy at `mega-studios.github.io/privateslm-site/` for old
 builds; its canonical links point to `omnimo.ai`.
 
+## The look
+
+`assets/style.css` is the whole design. `scripts/layout.py` holds the parts every page
+shares: the top bar, the home page's left rail, the prompt box, the "Continue in the app"
+window and the footer, in six languages. `gen_pages.py` puts them in the generated pages and
+`promo.py` in the hand-written ones (home, support, privacy, blog), so **change them in
+`layout.py`, not in the HTML**. `assets/app.js` runs the menus, the prompt box and the blog
+search. There is no web version of Omnimo: the prompt box copies the text on the visitor's
+own device and shows the App Store links; it sends nothing anywhere.
+
+A tool page may only claim what the released app does. Check a new claim against the app
+repo's release commit, not its `main`.
+
 ## Visitor counts
 
 `assets/site.js` loads Vercel Web Analytics (no cookies) and sends an "App Store" event
@@ -64,11 +77,13 @@ there; the script only lays them out — do not edit the generated HTML by hand)
 
 | Path | What | Data |
 |---|---|---|
+| `/tools/` | the list of tools and a page for each one | `tools.py`, laid out by `toolpages.py` |
+| `/pricing.html`, `/download.html`, `/brand.html` | plans, App Store links, name and icon | `toolpages.py` |
 | `/facts.html` | the fact sheet: models, prices, limits, privacy, changes | `guides.py` |
 | `/compare/` | Omnimo vs ChatGPT, Perplexity, Poe, ChatOn, Genie, Nova, ChatNow, Fello AI, AllChat, TypingMind | `compare.py`, `competitors.py` |
 | `/alternatives/` | alternatives to ChatGPT Plus, Poe, ChatOn, the Claude app, Private LLM | `compare.py` |
 | `/models/` | every cloud model Omnimo offers, by family, and model-vs-model pages | `models.py` |
-| `/use-cases/` | summarize a PDF, homework, translate, email, photo questions, images | `usecases.py` |
+| `/use-cases/` | summarize a PDF, homework, translate, email, photo questions, images | `usecases.py` (words), `toolpages.py` (layout) |
 | `/prompts/` | the prompt library: 8 categories, 64 prompts | `prompts.py` |
 | `/status/` | "Is ChatGPT / Claude / Gemini down?": links to the official status pages, no live status | `status.py` |
 | `/best/`, `/guides/` | the best AI chat apps for iPhone; Apple Intelligence with GPT, Claude and Gemini; free offline AI | `guides.py` |

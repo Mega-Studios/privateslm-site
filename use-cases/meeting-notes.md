@@ -2,31 +2,37 @@
 
 # Meeting notes with AI on iPhone and Mac
 
-Updated December 27, 2026
-
 Record a meeting in the room with your iPhone, iPad or Mac, or add a recording you already have. Omnimo writes down what was said and turns it into notes: a summary, the decisions, and who does what.
 
-## How to do it in Omnimo
+You finish in the app. [Get Omnimo for iPhone, iPad and Mac](https://apps.apple.com/app/id6504996891)
 
-1. Tell the people in the room you are recording, and ask if that is all right: in many places the law requires it.
+## How it works
 
-2. In Omnimo choose Record a meeting, or attach an audio file such as a voice memo.
+### **1**Tell people you record
 
-3. Ask for the notes, then save them as a Word or PDF file, or ask questions: *What did we decide about the budget?*
+Tell the people in the room you are recording, and ask if that is all right: in many places the law requires it.
 
-## Which model
+### **2**Record or add a file
+
+In Omnimo choose Record a meeting, or attach an audio file such as a voice memo.
+
+### **3**Ask for the notes
+
+Ask for the notes, then save them as a Word or PDF file, or ask questions: *What did we decide about the budget?*
+
+## Good to know
+
+### Which model to pick
 
 Any model writes the notes from the transcript. For a long meeting, Omnimo Pro reads the whole transcript in one go.
 
-## Where your data goes
+### Where your data goes
 
-Apple's speech recognition writes the transcript: on your device where your system and language allow it, otherwise with Apple's speech service. The recording is deleted once the text is in the chat. The text goes to the model you pick to write the notes; with Apple Intelligence it stays on the device. [Privacy policy](https://omnimo.ai/privacy.html).
+Apple's speech recognition writes the transcript: on your device where your system and language allow it, otherwise with Apple's speech service. The recording is deleted once the text is in the chat. The text goes to the model you pick to write the notes; with Apple Intelligence it stays on the device.
 
-## Prompts to start with
+### Prompts to start with
 
-- [Pull out every date and deadline](https://omnimo.ai/prompts/documents/extract-dates.html)
-
-- [Follow up without being pushy](https://omnimo.ai/prompts/email/follow-up.html)
+From the prompt library: [pull out every date and deadline](https://omnimo.ai/prompts/documents/extract-dates.html), [follow up without being pushy](https://omnimo.ai/prompts/email/follow-up.html).
 
 ## Questions
 
@@ -42,8 +48,16 @@ Up to four hours.
 
 No. The transcript has times, not names. The notes name people when the words make it clear.
 
-[Get Omnimo — free](https://apps.apple.com/app/id6504996891)
+### Can I use it in the browser?
 
-Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
+No, Omnimo has no web version. It is an app for iPhone, iPad and Mac. The box at the top of this page copies your text so you can paste it into the app.
+
+## More tools
+
+[Audio transcription](https://omnimo.ai/tools/audio-transcription.html)[Meeting agenda maker](https://omnimo.ai/tools/meeting-agenda.html)[AI email writer](https://omnimo.ai/use-cases/email.html)[AI report writer](https://omnimo.ai/tools/report-writer.html)
+
+[All tools](https://omnimo.ai/tools/)
+
+Published by the Omnimo team · Last updated December 27, 2026 · Checked against version 2.8.0 of the app · [Fact sheet](https://omnimo.ai/facts.html) Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
 
 Source: https://omnimo.ai/use-cases/meeting-notes.html

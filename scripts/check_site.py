@@ -176,6 +176,8 @@ def main():
                                 ("canonical", page.canonical), ("lang", page.lang)):
                 if not value:
                     errs.append(f"no {what}")
+                elif "<" in value:
+                    errs.append(f"markup inside the {what}: an unclosed quote swallows what follows it")
             if page.canonical and page.canonical != page_url(path):
                 errs.append(f"canonical {page.canonical} is not {page_url(path)}")
         visible = re.sub(r"\s+", " ", "".join(page.text))

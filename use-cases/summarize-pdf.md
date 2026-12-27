@@ -2,33 +2,37 @@
 
 # Summarize a PDF on iPhone, iPad or Mac
 
-Updated November 25, 2026
-
 Omnimo reads documents on your device and answers questions about them: a summary, the key dates, one clause, the numbers in a table. It works with PDF, Word, Excel, PowerPoint and Pages files and with scans.
 
-## How to do it in Omnimo
+You finish in the app. [Get Omnimo for iPhone, iPad and Mac](https://apps.apple.com/app/id6504996891)
 
-1. Tap the attachment button in a chat and choose the file, or scan a page with the camera.
+## How it works
 
-2. Ask: *Summarize this in five bullet points*, or something narrower: *What does it say about cancellation?*
+### **1**Attach or scan
 
-3. Ask follow-up questions in the same chat. Switch to a flagship model for a long or difficult document.
+Tap the attachment button in a chat and choose the file, or scan a page with the camera.
 
-## Which model
+### **2**Ask for what you need
+
+Ask: *Summarize this in five bullet points*, or something narrower: *What does it say about cancellation?*
+
+### **3**Go deeper
+
+Ask follow-up questions in the same chat. Switch to a flagship model for a long or difficult document.
+
+## Good to know
+
+### Which model to pick
 
 Any model reads the text. For long documents, Omnimo Pro reads them in one go, and flagships such as Claude Sonnet 5.5 or GPT-6 Sol are a good choice for careful reading. If a document is too long to read in one go, the app says which pages the answer covers.
 
-## Where your data goes
+### Where your data goes
 
-The document is turned into text on your device. That text goes to the model you picked, through Omnimo's server, to get the answer; Omnimo does not keep it. With Apple Intelligence nothing leaves the device. [Privacy policy](https://omnimo.ai/privacy.html).
+The document is turned into text on your device. That text goes to the model you picked, through Omnimo's server, to get the answer; Omnimo does not keep it. With Apple Intelligence nothing leaves the device.
 
-## Prompts to start with
+### Prompts to start with
 
-- [Summarize a document](https://omnimo.ai/prompts/documents/summarize-document.html)
-
-- [Find the red flags in a contract](https://omnimo.ai/prompts/documents/contract-red-flags.html)
-
-- [Pull out every date and deadline](https://omnimo.ai/prompts/documents/extract-dates.html)
+From the prompt library: [summarize a document](https://omnimo.ai/prompts/documents/summarize-document.html), [find the red flags in a contract](https://omnimo.ai/prompts/documents/contract-red-flags.html), [pull out every date and deadline](https://omnimo.ai/prompts/documents/extract-dates.html).
 
 ## Questions
 
@@ -40,8 +44,16 @@ Yes. Scans and photos of pages are read on your device and the text goes to the 
 
 The limit is the model's longest prompt in Omnimo: about 64K tokens for the free and Pro models, less for some flagships. On Pro a long document is read in one go.
 
-[Get Omnimo — free](https://apps.apple.com/app/id6504996891)
+### Can I use it in the browser?
 
-Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
+No, Omnimo has no web version. It is an app for iPhone, iPad and Mac. The box at the top of this page copies your text so you can paste it into the app.
+
+## More tools
+
+[Chat with documents](https://omnimo.ai/tools/chat-with-documents.html)[Text summarizer](https://omnimo.ai/tools/summarizer.html)[AI document maker](https://omnimo.ai/tools/ai-docs.html)[Deep research](https://omnimo.ai/tools/deep-research.html)
+
+[All tools](https://omnimo.ai/tools/)
+
+Published by the Omnimo team · Last updated December 27, 2026 · Checked against version 2.8.0 of the app · [Fact sheet](https://omnimo.ai/facts.html) Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
 
 Source: https://omnimo.ai/use-cases/summarize-pdf.html

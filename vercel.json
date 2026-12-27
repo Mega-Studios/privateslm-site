@@ -265,6 +265,46 @@
       "source": "/privacy/",
       "destination": "/privacy.html",
       "permanent": false
+    },
+    {
+      "source": "/pricing",
+      "destination": "/pricing.html",
+      "permanent": false
+    },
+    {
+      "source": "/pricing/",
+      "destination": "/pricing.html",
+      "permanent": false
+    },
+    {
+      "source": "/download",
+      "destination": "/download.html",
+      "permanent": false
+    },
+    {
+      "source": "/download/",
+      "destination": "/download.html",
+      "permanent": false
+    },
+    {
+      "source": "/brand",
+      "destination": "/brand.html",
+      "permanent": false
+    },
+    {
+      "source": "/brand/",
+      "destination": "/brand.html",
+      "permanent": false
+    },
+    {
+      "source": "/facts",
+      "destination": "/facts.html",
+      "permanent": false
+    },
+    {
+      "source": "/facts/",
+      "destination": "/facts.html",
+      "permanent": false
     }
   ],
   "headers": [

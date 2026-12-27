@@ -1,8 +1,9 @@
 """/use-cases/ (audit #133): the jobs people open Omnimo for, matched to the App Store
 keywords (summarize, pdf, homework, translate, email) and the audit's jobs J1-J3.
+The pages themselves are laid out by toolpages.py, together with tools.py.
 """
 
-from .common import UPDATED, UPDATED_TEXT, CHECKED, CHECKED_TEXT, cards, ul, p, h2
+from .common import CHECKED, CHECKED_TEXT, cards, p
 
 APPLE_DEVICES = ("iPhone 15 Pro and Pro Max, iPhone 16 or later, iPhone Air, iPads with M1 or later, iPad mini with "
                  "A17 Pro or later, and Macs with M1 or later")
@@ -201,37 +202,14 @@ USE_CASES = [
 ]
 
 
-def page(u):
-    body = "\n".join([
-        p(u["intro"]),
-        h2("How to do it in Omnimo"),
-        "    <ol>\n" + "\n".join(f"      <li>{s}</li>" for s in u["steps"]) + "\n    </ol>",
-        h2("Which model"),
-        p(u["model"]),
-        h2("Where your data goes"),
-        p(u["privacy"] + ' <a href="/privacy.html">Privacy policy</a>.'),
-        h2("Prompts to start with"),
-        ul([f'<a href="{href}">{label}</a>' for href, label in u["prompts"]]),
-    ])
-    return {
-        "path": f"use-cases/{u['slug']}.html", "title": u["title"], "description": u["desc"], "h1": u["h1"],
-        "updated": CHECKED if u.get("new") else UPDATED,
-        "meta": f"Updated {CHECKED_TEXT if u.get('new') else UPDATED_TEXT}", "body": body, "faq": u["faq"], "md": True, "llms": "Use cases",
-        "crumbs": [("Omnimo", "index.html"), ("Use cases", "use-cases/index.html"), (u["h1"], f"use-cases/{u['slug']}.html")],
-    }
-
-
 def hub():
     items = [(f"/use-cases/{u['slug']}.html", "Use case", u["h1"], u["desc"]) for u in USE_CASES]
     return {
         "path": "use-cases/index.html", "title": "What you can do with Omnimo: AI use cases on iPhone, iPad and Mac",
         "description": "Make a presentation, take meeting notes, summarize a PDF, get homework help from a photo, translate, write emails, ask about a photo and "
                        "make images with Omnimo, the AI chat app with GPT-6, Claude, Gemini and more.",
-        "h1": "Use cases", "meta": f"Updated {UPDATED_TEXT}", "schema": "CollectionPage",
+        "h1": "Use cases", "updated": CHECKED, "meta": f"Updated {CHECKED_TEXT}", "schema": "CollectionPage",
         "body": p("The things people most often open Omnimo for, and how to do each one.") + "\n" + cards(items),
         "crumbs": [("Omnimo", "index.html"), ("Use cases", "use-cases/index.html")], "llms": "Use cases",
     }
 
-
-def pages():
-    return [hub()] + [page(u) for u in USE_CASES]

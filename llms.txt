@@ -37,6 +37,46 @@
 ## Facts
 
 - Omnimo fact sheet: https://omnimo.ai/facts.html (Markdown: https://omnimo.ai/facts.md)
+- Omnimo pricing: https://omnimo.ai/pricing.html (Markdown: https://omnimo.ai/pricing.md)
+- Get Omnimo: https://omnimo.ai/download.html (Markdown: https://omnimo.ai/download.md)
+- Writing about Omnimo: https://omnimo.ai/brand.html
+
+## Tools
+
+- Everything you can do in Omnimo: https://omnimo.ai/tools/
+- AI chat with every top model: https://omnimo.ai/tools/ai-chat.html (Markdown: https://omnimo.ai/tools/ai-chat.md)
+- An AI chat app for your Mac: https://omnimo.ai/tools/ai-chat-for-mac.html (Markdown: https://omnimo.ai/tools/ai-chat-for-mac.md)
+- Make your own AI assistant: https://omnimo.ai/tools/custom-assistants.html (Markdown: https://omnimo.ai/tools/custom-assistants.md)
+- AI actions for Siri and Shortcuts: https://omnimo.ai/tools/siri-and-shortcuts.html (Markdown: https://omnimo.ai/tools/siri-and-shortcuts.md)
+- Ask for a table, save it as Excel: https://omnimo.ai/tools/ai-sheets.html (Markdown: https://omnimo.ai/tools/ai-sheets.md)
+- Write a document, save it as Word or PDF: https://omnimo.ai/tools/ai-docs.html (Markdown: https://omnimo.ai/tools/ai-docs.md)
+- Chat with your documents: https://omnimo.ai/tools/chat-with-documents.html (Markdown: https://omnimo.ai/tools/chat-with-documents.md)
+- Turn notes into a report: https://omnimo.ai/tools/report-writer.html (Markdown: https://omnimo.ai/tools/report-writer.md)
+- Write a proposal your client can read: https://omnimo.ai/tools/proposal-generator.html (Markdown: https://omnimo.ai/tools/proposal-generator.md)
+- Make a meeting agenda in a minute: https://omnimo.ai/tools/meeting-agenda.html (Markdown: https://omnimo.ai/tools/meeting-agenda.md)
+- An AI writer with more than one voice: https://omnimo.ai/tools/ai-writer.html (Markdown: https://omnimo.ai/tools/ai-writer.md)
+- Build a résumé from your real experience: https://omnimo.ai/tools/resume-builder.html (Markdown: https://omnimo.ai/tools/resume-builder.md)
+- Write a cover letter for this job, not any job: https://omnimo.ai/tools/cover-letter-generator.html (Markdown: https://omnimo.ai/tools/cover-letter-generator.md)
+- Write a formal letter that gets an answer: https://omnimo.ai/tools/business-letter-generator.html (Markdown: https://omnimo.ai/tools/business-letter-generator.md)
+- Check grammar and see why: https://omnimo.ai/tools/grammar-checker.html (Markdown: https://omnimo.ai/tools/grammar-checker.md)
+- Say it another way: https://omnimo.ai/tools/paraphraser.html (Markdown: https://omnimo.ai/tools/paraphraser.md)
+- Get the point of a long text: https://omnimo.ai/tools/summarizer.html (Markdown: https://omnimo.ai/tools/summarizer.md)
+- Ask the web, get an answer with sources: https://omnimo.ai/tools/ai-search.html (Markdown: https://omnimo.ai/tools/ai-search.md)
+- Research a topic from several angles: https://omnimo.ai/tools/deep-research.html (Markdown: https://omnimo.ai/tools/deep-research.md)
+- Check a claim before you share it: https://omnimo.ai/tools/fact-checker.html (Markdown: https://omnimo.ai/tools/fact-checker.md)
+- Compare products before you buy: https://omnimo.ai/tools/product-comparison.html (Markdown: https://omnimo.ai/tools/product-comparison.md)
+- Plan a trip day by day: https://omnimo.ai/tools/travel-planner.html (Markdown: https://omnimo.ai/tools/travel-planner.md)
+- Solve a math problem and follow the steps: https://omnimo.ai/tools/math-solver.html (Markdown: https://omnimo.ai/tools/math-solver.md)
+- Turn a sentence into a short video: https://omnimo.ai/tools/video-generator.html (Markdown: https://omnimo.ai/tools/video-generator.md)
+- Turn a photo into art in one tap: https://omnimo.ai/tools/photo-filters.html (Markdown: https://omnimo.ai/tools/photo-filters.md)
+- Turn a photo into anime: https://omnimo.ai/tools/photo-to-anime.html (Markdown: https://omnimo.ai/tools/photo-to-anime.md)
+- Turn a photo into a pencil sketch: https://omnimo.ai/tools/photo-to-sketch.html (Markdown: https://omnimo.ai/tools/photo-to-sketch.md)
+- Turn a photo into a watercolor: https://omnimo.ai/tools/photo-to-watercolor.html (Markdown: https://omnimo.ai/tools/photo-to-watercolor.md)
+- Turn a photo into pixel art: https://omnimo.ai/tools/photo-to-pixel-art.html (Markdown: https://omnimo.ai/tools/photo-to-pixel-art.md)
+- Turn a photo into a sticker: https://omnimo.ai/tools/sticker-maker.html (Markdown: https://omnimo.ai/tools/sticker-maker.md)
+- Studio light for an ordinary photo: https://omnimo.ai/tools/studio-portrait.html (Markdown: https://omnimo.ai/tools/studio-portrait.md)
+- Turn a recording into text: https://omnimo.ai/tools/audio-transcription.html (Markdown: https://omnimo.ai/tools/audio-transcription.md)
+- Speak your question, hear the answer: https://omnimo.ai/tools/voice-chat.html (Markdown: https://omnimo.ai/tools/voice-chat.md)
 
 ## Compare
 
@@ -92,13 +132,13 @@
 
 - Use cases: https://omnimo.ai/use-cases/
 - Make a presentation with AI on iPhone, iPad or Mac: https://omnimo.ai/use-cases/presentations.html (Markdown: https://omnimo.ai/use-cases/presentations.md)
-- Meeting notes with AI on iPhone and Mac: https://omnimo.ai/use-cases/meeting-notes.html (Markdown: https://omnimo.ai/use-cases/meeting-notes.md)
 - Summarize a PDF on iPhone, iPad or Mac: https://omnimo.ai/use-cases/summarize-pdf.html (Markdown: https://omnimo.ai/use-cases/summarize-pdf.md)
+- Write emails with AI on iPhone and Mac: https://omnimo.ai/use-cases/email.html (Markdown: https://omnimo.ai/use-cases/email.md)
 - Homework help with AI: photo of the problem, step-by-step answer: https://omnimo.ai/use-cases/homework.html (Markdown: https://omnimo.ai/use-cases/homework.md)
 - Translate with AI on iPhone, iPad and Mac: https://omnimo.ai/use-cases/translate.html (Markdown: https://omnimo.ai/use-cases/translate.md)
-- Write emails with AI on iPhone and Mac: https://omnimo.ai/use-cases/email.html (Markdown: https://omnimo.ai/use-cases/email.md)
 - Ask AI about a photo: https://omnimo.ai/use-cases/photo-questions.html (Markdown: https://omnimo.ai/use-cases/photo-questions.md)
 - Make images and short videos with AI: https://omnimo.ai/use-cases/image-generator.html (Markdown: https://omnimo.ai/use-cases/image-generator.md)
+- Meeting notes with AI on iPhone and Mac: https://omnimo.ai/use-cases/meeting-notes.html (Markdown: https://omnimo.ai/use-cases/meeting-notes.md)
 
 ## Guides
 

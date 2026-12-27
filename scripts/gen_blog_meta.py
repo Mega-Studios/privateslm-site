@@ -62,7 +62,7 @@ def read_post(path: Path) -> dict:
     if not published:
         sys.exit(f"{path.relative_to(ROOT)}: no date in the meta line: {meta_line!r}")
     updated = re.search(r"Updated[: ]+" + DATE.pattern, meta_line)
-    image = re.search(r'<img[^>]+src="\.\./(assets/[^"]+)"', text)
+    image = re.search(r'<img[^>]+src="\.\./(assets/[^"]+)"', text[text.find("<article"):text.find("</article>")])  # not the logo in the bar or footer
 
     return {
         "path": path, "text": text, "title": title, "description": description,

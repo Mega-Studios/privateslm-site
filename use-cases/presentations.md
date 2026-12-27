@@ -2,31 +2,37 @@
 
 # Make a presentation with AI on iPhone, iPad or Mac
 
-Updated December 27, 2026
-
 Give Omnimo a topic, or attach a document, and it writes a presentation: a title and slides with points and tables. Save it as a PowerPoint file, which also opens in Keynote, or as a PDF.
 
-## How to do it in Omnimo
+You finish in the app. [Get Omnimo for iPhone, iPad and Mac](https://apps.apple.com/app/id6504996891)
 
-1. Ask in a chat: *Make a 10-slide presentation about how solar panels work, for a school class.* Or attach a document and ask for slides from it.
+## How it works
 
-2. Change what you don't like in words: *Add a slide on cost*, *Shorter bullets*.
+### **1**Ask for the slides
 
-3. Tap Save as file under the answer and choose PowerPoint or PDF. The file also stays in My files.
+Ask in a chat: *Make a 10-slide presentation about how solar panels work, for a school class.* Or attach a document and ask for slides from it.
 
-## Which model
+### **2**Change them in words
+
+Change what you don't like in words: *Add a slide on cost*, *Shorter bullets*.
+
+### **3**Save as PowerPoint
+
+Tap Save as file under the answer and choose PowerPoint or PDF. The file also stays in My files.
+
+## Good to know
+
+### Which model to pick
 
 Any model can write one, the free ones included. For a presentation that has to argue a point, try a flagship such as Claude Sonnet 5.5 or GPT-6 Sol. The design is plain: Omnimo has no slide editor and adds no pictures, so finish the look in PowerPoint or Keynote. If you want an editor and designed slides, [Genspark](https://omnimo.ai/compare/omnimo-vs-genspark.html) does more.
 
-## Where your data goes
+### Where your data goes
 
-Your request goes to the model you picked, through Omnimo's server, which doesn't keep it. A document is read on your device and its text goes with the request. The PowerPoint file is made on your device. [Privacy policy](https://omnimo.ai/privacy.html).
+Your request goes to the model you picked, through Omnimo's server, which doesn't keep it. A document is read on your device and its text goes with the request. The PowerPoint file is made on your device.
 
-## Prompts to start with
+### Prompts to start with
 
-- [Summarize a document](https://omnimo.ai/prompts/documents/summarize-document.html)
-
-- [Explain it simply](https://omnimo.ai/prompts/study/explain-like-im-12.html)
+From the prompt library: [summarize a document](https://omnimo.ai/prompts/documents/summarize-document.html), [explain it simply](https://omnimo.ai/prompts/study/explain-like-im-12.html).
 
 ## Questions
 
@@ -38,8 +44,16 @@ Yes. Saving a file does not need Omnimo Pro. The free plan has a few cloud messa
 
 Yes, in PowerPoint or Keynote: it is a normal .pptx file. In Omnimo you change it by asking, and save it again.
 
-[Get Omnimo — free](https://apps.apple.com/app/id6504996891)
+### Can I use it in the browser?
 
-Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
+No, Omnimo has no web version. It is an app for iPhone, iPad and Mac. The box at the top of this page copies your text so you can paste it into the app.
+
+## More tools
+
+[AI document maker](https://omnimo.ai/tools/ai-docs.html)[AI report writer](https://omnimo.ai/tools/report-writer.html)[AI spreadsheet maker](https://omnimo.ai/tools/ai-sheets.html)[PDF summarizer](https://omnimo.ai/use-cases/summarize-pdf.html)
+
+[All tools](https://omnimo.ai/tools/)
+
+Published by the Omnimo team · Last updated December 27, 2026 · Checked against version 2.8.0 of the app · [Fact sheet](https://omnimo.ai/facts.html) Model and app names belong to their owners. Omnimo is an independent app and is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu, MiniMax, Mistral AI, Meta or Xiaomi, or with the other apps named on this site. AI can make mistakes; check important answers.
 
 Source: https://omnimo.ai/use-cases/presentations.html
