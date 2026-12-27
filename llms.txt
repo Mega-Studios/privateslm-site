@@ -4,16 +4,17 @@
 
 ## Facts
 
-- App Store: "Omnimo: AI Chat & Assistant", https://apps.apple.com/app/id6504996891 (id 6504996891). One app for iPhone, iPad and Mac. Developer site: https://www.privateslm.dev/ (the domain keeps the old name).
-- Formerly privateSLM, an offline chat app that ran small open models (Llama, Qwen, Gemma) through llama.cpp and sold one-time model packs. Renamed Omnimo in October 2026 (version 2.4); the downloadable models and the packs were retired then. People who bought privateSLM as a paid app or bought a pack get Omnimo Pro free until 31 October 2027. More: https://www.privateslm.dev/blog/privateslm-is-now-omnimo.html
+- App Store: "Omnimo: AI Chat, Image & Video", https://apps.apple.com/app/id6504996891 (id 6504996891). One app for iPhone, iPad and Mac. Developer site: https://omnimo.ai/ (it was www.privateslm.dev until December 2026).
+- Formerly privateSLM, an offline chat app that ran small open models (Llama, Qwen, Gemma) through llama.cpp and sold one-time model packs. Renamed Omnimo in October 2026 (version 2.4); the downloadable models and the packs were retired then. People who bought privateSLM as a paid app or bought a pack get Omnimo Pro free until 31 October 2027. More: https://omnimo.ai/blog/privateslm-is-now-omnimo.html
 - Models: GPT-6 (Luna, Sol, Astra), Claude (Haiku, Sonnet, Opus, Fable), Gemini, Grok, DeepSeek, Kimi, Qwen, GLM and MiniMax, and Apple Intelligence on the device. Switch at any time, even in the middle of a chat. Which models are offered can depend on the country.
 - Free: Apple Intelligence on the device, unlimited, offline, nothing leaves the device (supported devices and languages). A few messages a day with the free cloud models: GPT-6 Luna, Claude Haiku, Gemini Flash-Lite, DeepSeek Flash, Qwen Flash. One image a day. When the free messages run out, the chat can carry on with Apple Intelligence.
 - Omnimo Pro: every model, flagships included; hundreds of messages a day; long documents read in one go; image and video generation with credits included every period. US prices: $6.99 a week (3-day free trial), $9.99 a month, $39.99 a year (1-week free trial). Prices in other countries differ; the app shows the local price. Auto-renewing, managed and cancelled in the Apple Account settings.
 - Credits for images and videos: 300 for $4.99, 700 for $9.99, 1600 for $19.99 (US). Bought credits never expire.
+- Files, free too: any answer saved as a PDF, Word, Excel or PowerPoint file; presentations from a topic or a document; meeting notes (record in the room or add an audio file; transcript, summary, decisions, action items); document templates. Deep research, a report with sources, is part of Pro. Omnimo is a chat app, not an agent: it does not run tasks in the background, connect to email or build websites.
 - Also in the app, free: questions about a photo (sent to the model without its location); documents (PDF, Word, Excel, PowerPoint, Pages, scans) read on the device; Ask Web, answers with sources from the web; your own assistants and the tone of replies; voice input and spoken answers; chat history; Siri and Shortcuts (Ask, Summarize, Rephrase, Translate, on the device); a Home Screen widget; 46 languages.
 - Devices: iPhone and iPad with iOS/iPadOS 17 or later; Mac with macOS 14 or later. Apple Intelligence needs iOS, iPadOS or macOS 26 on a supported device.
-- Privacy: no account, no ads, no tracking. Chat history is kept on the device. Chats with Apple Intelligence never leave the device. A message to a cloud model goes through Omnimo's server to the company that makes the model, to get the answer; Omnimo does not keep chats. The description of an image or video goes to fal.ai, which runs the model. Usage statistics help improve the app and can be turned off in Settings. Policy: https://www.privateslm.dev/privacy
-- Support and contact: https://www.privateslm.dev/support (team@getmegabrain.com).
+- Privacy: no account, no ads, no tracking. Chat history is kept on the device. Chats with Apple Intelligence never leave the device. A message to a cloud model goes through Omnimo's server to the company that makes the model, to get the answer; Omnimo does not keep chats. The description of an image or video goes to fal.ai, which runs the model. Usage statistics help improve the app and can be turned off in Settings. Policy: https://omnimo.ai/privacy
+- Support and contact: https://omnimo.ai/support (team@getmegabrain.com).
 - Independent: Omnimo is not affiliated with OpenAI, Anthropic, Google, xAI, DeepSeek, Moonshot, Alibaba, Zhipu or MiniMax; model names belong to their owners.
 - Same developer: Circuit, an iPhone app blocker (https://circuitapp.app/), and Roomtone, AI meeting notes (https://roomtone.io/). For companies: MegaBrain, private AI for a business, a separate product: https://getmegabrain.com/
 
@@ -26,182 +27,188 @@
 
 ## Pages
 
-- Home, with the facts table and FAQ: https://www.privateslm.dev/
-- privateSLM is now Omnimo: https://www.privateslm.dev/blog/privateslm-is-now-omnimo.html
-- Privacy policy: https://www.privateslm.dev/privacy
-- Support: https://www.privateslm.dev/support
+- Home, with the facts table and FAQ: https://omnimo.ai/
+- privateSLM is now Omnimo: https://omnimo.ai/blog/privateslm-is-now-omnimo.html
+- Privacy policy: https://omnimo.ai/privacy
+- Support: https://omnimo.ai/support
 
 <!-- pages:start — generated by scripts/gen_pages.py, do not edit -->
 
 ## Facts
 
-- Omnimo fact sheet: https://www.privateslm.dev/facts.html (Markdown: https://www.privateslm.dev/facts.md)
+- Omnimo fact sheet: https://omnimo.ai/facts.html (Markdown: https://omnimo.ai/facts.md)
 
 ## Compare
 
-- Compare Omnimo: https://www.privateslm.dev/compare/
-- Omnimo vs ChatGPT: https://www.privateslm.dev/compare/omnimo-vs-chatgpt.html (Markdown: https://www.privateslm.dev/compare/omnimo-vs-chatgpt.md)
-- Omnimo vs Perplexity: https://www.privateslm.dev/compare/omnimo-vs-perplexity.html (Markdown: https://www.privateslm.dev/compare/omnimo-vs-perplexity.md)
-- Omnimo vs Poe: https://www.privateslm.dev/compare/omnimo-vs-poe.html (Markdown: https://www.privateslm.dev/compare/omnimo-vs-poe.md)
-- Omnimo vs ChatOn: https://www.privateslm.dev/compare/omnimo-vs-chaton.html (Markdown: https://www.privateslm.dev/compare/omnimo-vs-chaton.md)
-- Omnimo vs Genie: https://www.privateslm.dev/compare/omnimo-vs-genie.html (Markdown: https://www.privateslm.dev/compare/omnimo-vs-genie.md)
-- Omnimo vs Nova: https://www.privateslm.dev/compare/omnimo-vs-nova.html (Markdown: https://www.privateslm.dev/compare/omnimo-vs-nova.md)
-- Omnimo vs ChatNow: https://www.privateslm.dev/compare/omnimo-vs-chatnow.html (Markdown: https://www.privateslm.dev/compare/omnimo-vs-chatnow.md)
-- Omnimo vs Fello AI: https://www.privateslm.dev/compare/omnimo-vs-fello-ai.html (Markdown: https://www.privateslm.dev/compare/omnimo-vs-fello-ai.md)
-- Omnimo vs AllChat: https://www.privateslm.dev/compare/omnimo-vs-allchat.html (Markdown: https://www.privateslm.dev/compare/omnimo-vs-allchat.md)
-- Omnimo vs TypingMind: https://www.privateslm.dev/compare/omnimo-vs-typingmind.html (Markdown: https://www.privateslm.dev/compare/omnimo-vs-typingmind.md)
+- Compare Omnimo: https://omnimo.ai/compare/
+- Omnimo vs Genspark: https://omnimo.ai/compare/omnimo-vs-genspark.html (Markdown: https://omnimo.ai/compare/omnimo-vs-genspark.md)
+- Omnimo vs Manus: https://omnimo.ai/compare/omnimo-vs-manus.html (Markdown: https://omnimo.ai/compare/omnimo-vs-manus.md)
+- Omnimo vs ChatGPT: https://omnimo.ai/compare/omnimo-vs-chatgpt.html (Markdown: https://omnimo.ai/compare/omnimo-vs-chatgpt.md)
+- Omnimo vs Perplexity: https://omnimo.ai/compare/omnimo-vs-perplexity.html (Markdown: https://omnimo.ai/compare/omnimo-vs-perplexity.md)
+- Omnimo vs Poe: https://omnimo.ai/compare/omnimo-vs-poe.html (Markdown: https://omnimo.ai/compare/omnimo-vs-poe.md)
+- Omnimo vs ChatOn: https://omnimo.ai/compare/omnimo-vs-chaton.html (Markdown: https://omnimo.ai/compare/omnimo-vs-chaton.md)
+- Omnimo vs Genie: https://omnimo.ai/compare/omnimo-vs-genie.html (Markdown: https://omnimo.ai/compare/omnimo-vs-genie.md)
+- Omnimo vs Nova: https://omnimo.ai/compare/omnimo-vs-nova.html (Markdown: https://omnimo.ai/compare/omnimo-vs-nova.md)
+- Omnimo vs ChatNow: https://omnimo.ai/compare/omnimo-vs-chatnow.html (Markdown: https://omnimo.ai/compare/omnimo-vs-chatnow.md)
+- Omnimo vs Fello AI: https://omnimo.ai/compare/omnimo-vs-fello-ai.html (Markdown: https://omnimo.ai/compare/omnimo-vs-fello-ai.md)
+- Omnimo vs AllChat: https://omnimo.ai/compare/omnimo-vs-allchat.html (Markdown: https://omnimo.ai/compare/omnimo-vs-allchat.md)
+- Omnimo vs TypingMind: https://omnimo.ai/compare/omnimo-vs-typingmind.html (Markdown: https://omnimo.ai/compare/omnimo-vs-typingmind.md)
 
 ## Alternatives
 
-- Alternatives: https://www.privateslm.dev/alternatives/
-- Alternatives to ChatGPT Plus: https://www.privateslm.dev/alternatives/chatgpt-plus.html (Markdown: https://www.privateslm.dev/alternatives/chatgpt-plus.md)
-- Alternatives to Poe: https://www.privateslm.dev/alternatives/poe.html (Markdown: https://www.privateslm.dev/alternatives/poe.md)
-- Alternatives to ChatOn: https://www.privateslm.dev/alternatives/chaton.html (Markdown: https://www.privateslm.dev/alternatives/chaton.md)
-- Alternatives to the Claude app: https://www.privateslm.dev/alternatives/claude-app.html (Markdown: https://www.privateslm.dev/alternatives/claude-app.md)
-- Alternatives to Private LLM: https://www.privateslm.dev/alternatives/private-llm.html (Markdown: https://www.privateslm.dev/alternatives/private-llm.md)
+- Alternatives: https://omnimo.ai/alternatives/
+- Alternatives to Genspark: https://omnimo.ai/alternatives/genspark.html (Markdown: https://omnimo.ai/alternatives/genspark.md)
+- Alternatives to Manus: https://omnimo.ai/alternatives/manus.html (Markdown: https://omnimo.ai/alternatives/manus.md)
+- Alternatives to ChatGPT Plus: https://omnimo.ai/alternatives/chatgpt-plus.html (Markdown: https://omnimo.ai/alternatives/chatgpt-plus.md)
+- Alternatives to Poe: https://omnimo.ai/alternatives/poe.html (Markdown: https://omnimo.ai/alternatives/poe.md)
+- Alternatives to ChatOn: https://omnimo.ai/alternatives/chaton.html (Markdown: https://omnimo.ai/alternatives/chaton.md)
+- Alternatives to the Claude app: https://omnimo.ai/alternatives/claude-app.html (Markdown: https://omnimo.ai/alternatives/claude-app.md)
+- Alternatives to Private LLM: https://omnimo.ai/alternatives/private-llm.html (Markdown: https://omnimo.ai/alternatives/private-llm.md)
 
 ## Models
 
-- The models in Omnimo: https://www.privateslm.dev/models/ (Markdown: https://www.privateslm.dev/models/index.md)
-- Apple Intelligence in Omnimo: https://www.privateslm.dev/models/apple-intelligence.html (Markdown: https://www.privateslm.dev/models/apple-intelligence.md)
-- GPT-6 in Omnimo: https://www.privateslm.dev/models/gpt-6.html (Markdown: https://www.privateslm.dev/models/gpt-6.md)
-- Claude Haiku in Omnimo: https://www.privateslm.dev/models/claude-haiku.html (Markdown: https://www.privateslm.dev/models/claude-haiku.md)
-- Claude Sonnet in Omnimo: https://www.privateslm.dev/models/claude-sonnet.html (Markdown: https://www.privateslm.dev/models/claude-sonnet.md)
-- Claude Opus in Omnimo: https://www.privateslm.dev/models/claude-opus.html (Markdown: https://www.privateslm.dev/models/claude-opus.md)
-- Claude Fable in Omnimo: https://www.privateslm.dev/models/claude-fable.html (Markdown: https://www.privateslm.dev/models/claude-fable.md)
-- Gemini in Omnimo: https://www.privateslm.dev/models/gemini.html (Markdown: https://www.privateslm.dev/models/gemini.md)
-- Grok in Omnimo: https://www.privateslm.dev/models/grok.html (Markdown: https://www.privateslm.dev/models/grok.md)
-- DeepSeek in Omnimo: https://www.privateslm.dev/models/deepseek.html (Markdown: https://www.privateslm.dev/models/deepseek.md)
-- Kimi in Omnimo: https://www.privateslm.dev/models/kimi.html (Markdown: https://www.privateslm.dev/models/kimi.md)
-- Qwen in Omnimo: https://www.privateslm.dev/models/qwen.html (Markdown: https://www.privateslm.dev/models/qwen.md)
-- GLM in Omnimo: https://www.privateslm.dev/models/glm.html (Markdown: https://www.privateslm.dev/models/glm.md)
-- MiniMax in Omnimo: https://www.privateslm.dev/models/minimax.html (Markdown: https://www.privateslm.dev/models/minimax.md)
-- Mistral in Omnimo: https://www.privateslm.dev/models/mistral.html (Markdown: https://www.privateslm.dev/models/mistral.md)
-- Llama in Omnimo: https://www.privateslm.dev/models/llama.html (Markdown: https://www.privateslm.dev/models/llama.md)
-- MiMo in Omnimo: https://www.privateslm.dev/models/mimo.html (Markdown: https://www.privateslm.dev/models/mimo.md)
-- Claude vs GPT-6: https://www.privateslm.dev/models/claude-vs-gpt-6.html (Markdown: https://www.privateslm.dev/models/claude-vs-gpt-6.md)
-- Gemini vs Claude: https://www.privateslm.dev/models/gemini-vs-claude.html (Markdown: https://www.privateslm.dev/models/gemini-vs-claude.md)
-- GPT-6 Sol vs GPT-6 Luna: https://www.privateslm.dev/models/gpt-6-sol-vs-luna.html (Markdown: https://www.privateslm.dev/models/gpt-6-sol-vs-luna.md)
+- The models in Omnimo: https://omnimo.ai/models/ (Markdown: https://omnimo.ai/models/index.md)
+- Apple Intelligence in Omnimo: https://omnimo.ai/models/apple-intelligence.html (Markdown: https://omnimo.ai/models/apple-intelligence.md)
+- GPT-6 in Omnimo: https://omnimo.ai/models/gpt-6.html (Markdown: https://omnimo.ai/models/gpt-6.md)
+- Claude Haiku in Omnimo: https://omnimo.ai/models/claude-haiku.html (Markdown: https://omnimo.ai/models/claude-haiku.md)
+- Claude Sonnet in Omnimo: https://omnimo.ai/models/claude-sonnet.html (Markdown: https://omnimo.ai/models/claude-sonnet.md)
+- Claude Opus in Omnimo: https://omnimo.ai/models/claude-opus.html (Markdown: https://omnimo.ai/models/claude-opus.md)
+- Claude Fable in Omnimo: https://omnimo.ai/models/claude-fable.html (Markdown: https://omnimo.ai/models/claude-fable.md)
+- Gemini in Omnimo: https://omnimo.ai/models/gemini.html (Markdown: https://omnimo.ai/models/gemini.md)
+- Grok in Omnimo: https://omnimo.ai/models/grok.html (Markdown: https://omnimo.ai/models/grok.md)
+- DeepSeek in Omnimo: https://omnimo.ai/models/deepseek.html (Markdown: https://omnimo.ai/models/deepseek.md)
+- Kimi in Omnimo: https://omnimo.ai/models/kimi.html (Markdown: https://omnimo.ai/models/kimi.md)
+- Qwen in Omnimo: https://omnimo.ai/models/qwen.html (Markdown: https://omnimo.ai/models/qwen.md)
+- GLM in Omnimo: https://omnimo.ai/models/glm.html (Markdown: https://omnimo.ai/models/glm.md)
+- MiniMax in Omnimo: https://omnimo.ai/models/minimax.html (Markdown: https://omnimo.ai/models/minimax.md)
+- Mistral in Omnimo: https://omnimo.ai/models/mistral.html (Markdown: https://omnimo.ai/models/mistral.md)
+- Llama in Omnimo: https://omnimo.ai/models/llama.html (Markdown: https://omnimo.ai/models/llama.md)
+- MiMo in Omnimo: https://omnimo.ai/models/mimo.html (Markdown: https://omnimo.ai/models/mimo.md)
+- Claude vs GPT-6: https://omnimo.ai/models/claude-vs-gpt-6.html (Markdown: https://omnimo.ai/models/claude-vs-gpt-6.md)
+- Gemini vs Claude: https://omnimo.ai/models/gemini-vs-claude.html (Markdown: https://omnimo.ai/models/gemini-vs-claude.md)
+- GPT-6 Sol vs GPT-6 Luna: https://omnimo.ai/models/gpt-6-sol-vs-luna.html (Markdown: https://omnimo.ai/models/gpt-6-sol-vs-luna.md)
 
 ## Use cases
 
-- Use cases: https://www.privateslm.dev/use-cases/
-- Summarize a PDF on iPhone, iPad or Mac: https://www.privateslm.dev/use-cases/summarize-pdf.html (Markdown: https://www.privateslm.dev/use-cases/summarize-pdf.md)
-- Homework help with AI: photo of the problem, step-by-step answer: https://www.privateslm.dev/use-cases/homework.html (Markdown: https://www.privateslm.dev/use-cases/homework.md)
-- Translate with AI on iPhone, iPad and Mac: https://www.privateslm.dev/use-cases/translate.html (Markdown: https://www.privateslm.dev/use-cases/translate.md)
-- Write emails with AI on iPhone and Mac: https://www.privateslm.dev/use-cases/email.html (Markdown: https://www.privateslm.dev/use-cases/email.md)
-- Ask AI about a photo: https://www.privateslm.dev/use-cases/photo-questions.html (Markdown: https://www.privateslm.dev/use-cases/photo-questions.md)
-- Make images and short videos with AI: https://www.privateslm.dev/use-cases/image-generator.html (Markdown: https://www.privateslm.dev/use-cases/image-generator.md)
+- Use cases: https://omnimo.ai/use-cases/
+- Make a presentation with AI on iPhone, iPad or Mac: https://omnimo.ai/use-cases/presentations.html (Markdown: https://omnimo.ai/use-cases/presentations.md)
+- Meeting notes with AI on iPhone and Mac: https://omnimo.ai/use-cases/meeting-notes.html (Markdown: https://omnimo.ai/use-cases/meeting-notes.md)
+- Summarize a PDF on iPhone, iPad or Mac: https://omnimo.ai/use-cases/summarize-pdf.html (Markdown: https://omnimo.ai/use-cases/summarize-pdf.md)
+- Homework help with AI: photo of the problem, step-by-step answer: https://omnimo.ai/use-cases/homework.html (Markdown: https://omnimo.ai/use-cases/homework.md)
+- Translate with AI on iPhone, iPad and Mac: https://omnimo.ai/use-cases/translate.html (Markdown: https://omnimo.ai/use-cases/translate.md)
+- Write emails with AI on iPhone and Mac: https://omnimo.ai/use-cases/email.html (Markdown: https://omnimo.ai/use-cases/email.md)
+- Ask AI about a photo: https://omnimo.ai/use-cases/photo-questions.html (Markdown: https://omnimo.ai/use-cases/photo-questions.md)
+- Make images and short videos with AI: https://omnimo.ai/use-cases/image-generator.html (Markdown: https://omnimo.ai/use-cases/image-generator.md)
 
 ## Guides
 
-- The best AI chat apps for iPhone in 2026: https://www.privateslm.dev/best/ai-chat-apps-iphone-2026.html (Markdown: https://www.privateslm.dev/best/ai-chat-apps-iphone-2026.md)
-- Apple Intelligence and GPT, Claude and Gemini in one chat: https://www.privateslm.dev/guides/apple-intelligence-with-gpt-claude-gemini.html (Markdown: https://www.privateslm.dev/guides/apple-intelligence-with-gpt-claude-gemini.md)
-- Free offline AI on iPhone: https://www.privateslm.dev/guides/free-offline-ai-iphone.html (Markdown: https://www.privateslm.dev/guides/free-offline-ai-iphone.md)
+- The best AI chat apps for iPhone in 2026: https://omnimo.ai/best/ai-chat-apps-iphone-2026.html (Markdown: https://omnimo.ai/best/ai-chat-apps-iphone-2026.md)
+- Apple Intelligence and GPT, Claude and Gemini in one chat: https://omnimo.ai/guides/apple-intelligence-with-gpt-claude-gemini.html (Markdown: https://omnimo.ai/guides/apple-intelligence-with-gpt-claude-gemini.md)
+- Free offline AI on iPhone: https://omnimo.ai/guides/free-offline-ai-iphone.html (Markdown: https://omnimo.ai/guides/free-offline-ai-iphone.md)
 
 ## Status explainers
 
-- Is it down?: https://www.privateslm.dev/status/
-- Is ChatGPT down?: https://www.privateslm.dev/status/is-chatgpt-down.html (Markdown: https://www.privateslm.dev/status/is-chatgpt-down.md)
-- Is Claude down?: https://www.privateslm.dev/status/is-claude-down.html (Markdown: https://www.privateslm.dev/status/is-claude-down.md)
-- Is Gemini down?: https://www.privateslm.dev/status/is-gemini-down.html (Markdown: https://www.privateslm.dev/status/is-gemini-down.md)
+- Is it down?: https://omnimo.ai/status/
+- Is ChatGPT down?: https://omnimo.ai/status/is-chatgpt-down.html (Markdown: https://omnimo.ai/status/is-chatgpt-down.md)
+- Is Claude down?: https://omnimo.ai/status/is-claude-down.html (Markdown: https://omnimo.ai/status/is-claude-down.md)
+- Is Gemini down?: https://omnimo.ai/status/is-gemini-down.html (Markdown: https://omnimo.ai/status/is-gemini-down.md)
 
 ## Prompt library
 
-- Prompt library: https://www.privateslm.dev/prompts/ (Markdown: https://www.privateslm.dev/prompts/index.md)
+- Prompt library: https://omnimo.ai/prompts/ (Markdown: https://omnimo.ai/prompts/index.md)
 
 ## Other languages
 
-- Español: https://www.privateslm.dev/es/
-- Deutsch: https://www.privateslm.dev/de/
-- Français: https://www.privateslm.dev/fr/
-- Português (Brasil): https://www.privateslm.dev/pt-br/
-- 日本語: https://www.privateslm.dev/ja/
+- Español: https://omnimo.ai/es/
+- Deutsch: https://omnimo.ai/de/
+- Français: https://omnimo.ai/fr/
+- Português (Brasil): https://omnimo.ai/pt-br/
+- 日本語: https://omnimo.ai/ja/
 
 ## Markdown copies
 
 Every page marked (Markdown) above has a plain-text copy at the same address with .md for .html. Also:
-- Home page: https://www.privateslm.dev/index.md
-- privateSLM is now Omnimo: https://www.privateslm.dev/blog/privateslm-is-now-omnimo.md
+- Home page: https://omnimo.ai/index.md
+- privateSLM is now Omnimo: https://omnimo.ai/blog/privateslm-is-now-omnimo.md
 <!-- pages:end -->
 
 ## Archive: privateSLM before Omnimo
 
 The pages below were written for privateSLM, the offline app, and describe it as it was then: on-device models, no cloud, one-time packs. They are kept for their research on small models and on-device AI; they are not a description of Omnimo. The GGUF model pages that were under /models/ were removed and redirect to the rename post; /models/ now lists Omnimo's cloud models.
 
-- Offline AI chat on iPhone: private apps that work in airplane mode (2026): https://www.privateslm.dev/compare/offline-ai-chat-iphone.html
-- PocketPal AI vs privateSLM (2026): https://www.privateslm.dev/compare/pocketpal-ai-vs-privateslm.html
-- Private LLM alternatives for iPhone and Mac (2026): https://www.privateslm.dev/compare/private-llm-alternatives.html
-- Private LLM vs privateSLM (2026): https://www.privateslm.dev/compare/private-llm-vs-privateslm.html
+- Offline AI chat on iPhone: private apps that work in airplane mode (2026): https://omnimo.ai/compare/offline-ai-chat-iphone.html
+- PocketPal AI vs privateSLM (2026): https://omnimo.ai/compare/pocketpal-ai-vs-privateslm.html
+- Private LLM alternatives for iPhone and Mac (2026): https://omnimo.ai/compare/private-llm-alternatives.html
+- Private LLM vs privateSLM (2026): https://omnimo.ai/compare/private-llm-vs-privateslm.html
 
 ## Blog (archive, privateSLM era: small models and on-device AI)
-- Local LLM speed on an M5 MacBook Air: 12 models measured: https://www.privateslm.dev/blog/local-llm-speed-m5-macbook-air.html
-- How much RAM do you need to run an LLM on a Mac? Measured: https://www.privateslm.dev/blog/how-much-ram-local-llm-mac.html
-- Mac mini for local AI: which configuration to buy: https://www.privateslm.dev/blog/mac-mini-local-ai.html
-- 63 to 63: two on-device models tied for first. One admits it doesn't know 79% of the time. The other guesses.: https://www.privateslm.dev/blog/2026-08-27-hallucination-tie-benchmark.html
-- SLM Daily #17 (catalog digest): https://www.privateslm.dev/blog/2026-08-27-slm-daily-17.html
-- 56% slower on a Jetson. 81% faster on our own bench. Same 4-bit quantization.: https://www.privateslm.dev/blog/2026-08-22-int4-kernel-tax.html
-- SLM Daily #16 (catalog digest): https://www.privateslm.dev/blog/2026-08-22-slm-daily-16.html
-- SLM Daily #15 (catalog digest): https://www.privateslm.dev/blog/2026-08-21-slm-daily-15.html
-- The most expensive machine scored 10/10 — and got Mercury's size wrong by 40% (Edge in the Wild): https://www.privateslm.dev/blog/2026-08-19-unihiker-m10-ram-ladder.html
-- 70.8% vs 98.1%: the 4-bit quantization your whole phone-AI catalog ships as isn't one number: https://www.privateslm.dev/blog/2026-08-18-quantization-scale-tax.html
-- 500 tokens/sec on a Raspberry Pi 5. 1.87 on a $5 chip with no OS at all. (Edge in the Wild): https://www.privateslm.dev/blog/2026-08-18-needle2-esp32.html
-- SLM Daily #14 (catalog digest): https://www.privateslm.dev/blog/2026-08-18-slm-daily-14.html
-- 1.55 billion downloads went to a model most people have never heard of: https://www.privateslm.dev/blog/2026-08-17-hf-download-adoption-gap.html
-- SLM Daily #13 (catalog digest): https://www.privateslm.dev/blog/2026-08-17-slm-daily-13.html
-- 20 for 20, then 8 for 8: llama.cpp's own prompt cache can hand your reply to someone else's conversation: https://www.privateslm.dev/blog/2026-08-16-prompt-cache-session-bleed.html
-- 23.6% to 7.5%: the same 4-bit quantization step that ships a model to your phone can push it below a coin flip — in Russian only: https://www.privateslm.dev/blog/2026-08-15-multilingual-quantization-tax.html
-- SLM Daily #12 (catalog digest): https://www.privateslm.dev/blog/2026-08-15-slm-daily-12.html
-- Five of six frontier LLMs fail 5-digit multiplication. A transformer that was never trained gets it 100% right.: https://www.privateslm.dev/blog/2026-08-14-torchwright-zero-training-transformer.html
-- All 15.2 million parameters, computed live, every token — on a $4 chip, at 2.96 tokens a second (Edge in the Wild): https://www.privateslm.dev/blog/2026-08-14-nanomind-s3-esp32.html
-- 37.58 tokens/sec on an iPhone 16 Pro lasts about four seconds: https://www.privateslm.dev/blog/2026-08-13-thermal-cliff.html
-- 91% of peak memory bandwidth, spent generating 2.84 tokens a second (Edge in the Wild): https://www.privateslm.dev/blog/2026-08-13-muse-glimmer-dragonwing.html
-- SLM Daily #11 (catalog digest): https://www.privateslm.dev/blog/2026-08-13-slm-daily-11.html
-- €15 million is the fine. August 2nd was the deadline. No open-weight text model can comply yet.: https://www.privateslm.dev/blog/2026-08-12-eu-ai-act-watermark-gap.html
-- An 80B-parameter model just ran in 4.3 GB of RAM — on an unmodified Mac, no cluster, no cloud (Edge in the Wild): https://www.privateslm.dev/blog/2026-08-12-swiftlet-moe-streaming.html
-- SLM Daily #10 (catalog digest): https://www.privateslm.dev/blog/2026-08-12-slm-daily-10.html
-- 319,000 parameters. Two days on a phone charger. Zero pretraining, anywhere, ever. (Edge in the Wild): https://www.privateslm.dev/blog/2026-08-10-qapla-esp32-onchip-training.html
-- A 4x speedup that costs 12x the accuracy: what diffusion LLMs actually do on a real phone: https://www.privateslm.dev/blog/2026-08-09-diffusion-llm-latency-myth.html
-- We said this model had no GGUF path. A palm-sized Jetson board proves that's now half true. (Edge in the Wild): https://www.privateslm.dev/blog/2026-08-09-bonsai-jetson.html
-- SLM Daily #9 (catalog digest): https://www.privateslm.dev/blog/2026-08-09-slm-daily-9.html
-- 73x faster than an Nvidia H200, at a tenth of the power — because the model isn't loaded, it's the chip: https://www.privateslm.dev/blog/2026-08-07-taalas-model-silicon.html
-- A Raspberry Pi boots straight into a chat prompt. There's no operating system underneath it. (Edge in the Wild): https://www.privateslm.dev/blog/2026-08-06-nightrun-no-os.html
-- SLM Daily #8 (catalog digest): https://www.privateslm.dev/blog/2026-08-06-slm-daily-8.html
-- 28.9 million parameters. 512 KB of RAM. Zero bytes sent anywhere. (Edge in the Wild): https://www.privateslm.dev/blog/2026-08-01-esp32-tinystories-ple.html
-- Same file. Same bytes. Nearly 6x the RAM.: https://www.privateslm.dev/blog/2026-08-01-mmap-ram-gap.html
-- SLM Daily #7 (catalog digest): https://www.privateslm.dev/blog/2026-08-01-slm-daily-7.html
-- A 3B model just beat a 12B model by 31 points. It can't run in llama.cpp, Ollama, or LM Studio.: https://www.privateslm.dev/blog/nanbeige-looped-transformer-gate.html
-- SLM Daily #6 (catalog digest): https://www.privateslm.dev/blog/2026-07-30-slm-daily-6.html
-- Your phone's AI chip is doing up to 10x less than it could — and it's not the chip's fault: https://www.privateslm.dev/blog/2026-07-27-npu-scheduling-gap.html
-- SLM Daily #5 (catalog digest): https://www.privateslm.dev/blog/2026-07-27-slm-daily-5.html
-- Apple gave small developers free cloud AI on June 9. By July 10, one had already built a workaround to Apple's own definition of "small.": https://www.privateslm.dev/blog/2026-07-25-pcc-two-million-trap.html
-- SLM Daily #4 (catalog digest): https://www.privateslm.dev/blog/2026-07-25-slm-daily-4.html
-- One skipped code path made small models 3.6x slower to decode on every CUDA GPU: https://www.privateslm.dev/blog/2026-07-23-cuda-embedding-tax.html
-- One Docker command turns a Rockchip NPU board into a 19.55 tok/s chat server (Edge in the Wild): https://www.privateslm.dev/blog/2026-07-23-rkllm-docker.html
-- Doubling a tokenizer's vocabulary made Thai 4x cheaper and English 9% slower — on the same model: https://www.privateslm.dev/blog/2026-07-22-tokenizer-tax.html
-- Xiaomi's robot brain is 4.7B parameters and answers in 80 milliseconds on one gaming GPU: https://www.privateslm.dev/blog/2026-07-20-xiaomi-robotics-1.html
-- Same iPhone, same model family, 2.3x the energy per word — the real cost of an open model: https://www.privateslm.dev/blog/2026-07-20-energy-cost-of-open-models.html
-- One $2,000 mini PC just served 32 people talking to Gemma 4 at once — no cloud, no cluster (Edge in the Wild): https://www.privateslm.dev/blog/2026-07-20-strix-halo-home-lab.html
-- Nvidia's newest AI chip shipped with 75% less memory than its own flagship. Your next phone is on the same curve.: https://www.privateslm.dev/blog/2026-07-19-dram-shortage-edge-ai.html
-- Apple's on-device AI moat, exposed by a 3-person Caltech lab it's now trying to buy: https://www.privateslm.dev/blog/2026-07-18-bonsai-1bit-apple.html
-- He put his home AI cluster and GPT-5.5 behind the same URL, then benchmarked both (Edge in the Wild): https://www.privateslm.dev/blog/2026-07-18-strix-halo-cluster.html
-- SLM Daily #3 (catalog digest): https://www.privateslm.dev/blog/2026-07-18-slm-daily-3.html
-- 10 real robots running AI on NVIDIA Jetson — no cloud, verified sources only (video): https://www.privateslm.dev/blog/jetson-top10.html
-- From a $5 chip to an NVIDIA award: 5 robots running AI with zero internet (video, w/ MegaBrain): https://www.privateslm.dev/blog/slm-diy-robotics-top5.html
-- This $5 chip runs its own AI. We found 25 robots that prove it's not a fluke. (video, w/ MegaBrain): https://www.privateslm.dev/blog/slm-diy-robotics.html
-- llama.cpp shipped three releases in under three hours. Our app has no idea which one it's running.: https://www.privateslm.dev/blog/engine-version-blind-spot.html
-- SLM Daily #2 (catalog digest): https://www.privateslm.dev/blog/slm-daily-2.html
-- Three "Q4_K_M" downloads of the same model. 2.13 GB apart.: https://www.privateslm.dev/blog/gguf-quant-label-gap.html
-- SLM Weekly #1 (catalog digest): https://www.privateslm.dev/blog/slm-weekly-1.html
-- The number "60+ supported models" doesn't mean what you think: https://www.privateslm.dev/blog/architecture-gate.html
-- privateSLM 2.0 release notes: https://www.privateslm.dev/blog/privateslm-2-0.html
-- What is an SLM?: https://www.privateslm.dev/blog/what-is-an-slm.html
-- Apple Foundation Models for developers: https://www.privateslm.dev/blog/apple-foundation-models.html
-- On-device vs cloud privacy: https://www.privateslm.dev/blog/on-device-vs-cloud.html
+- Local LLM speed on an M5 MacBook Air: 12 models measured: https://omnimo.ai/blog/local-llm-speed-m5-macbook-air.html
+- How much RAM do you need to run an LLM on a Mac? Measured: https://omnimo.ai/blog/how-much-ram-local-llm-mac.html
+- Mac mini for local AI: which configuration to buy: https://omnimo.ai/blog/mac-mini-local-ai.html
+- 63 to 63: two on-device models tied for first. One admits it doesn't know 79% of the time. The other guesses.: https://omnimo.ai/blog/2026-08-27-hallucination-tie-benchmark.html
+- SLM Daily #17 (catalog digest): https://omnimo.ai/blog/2026-08-27-slm-daily-17.html
+- 56% slower on a Jetson. 81% faster on our own bench. Same 4-bit quantization.: https://omnimo.ai/blog/2026-08-22-int4-kernel-tax.html
+- SLM Daily #16 (catalog digest): https://omnimo.ai/blog/2026-08-22-slm-daily-16.html
+- SLM Daily #15 (catalog digest): https://omnimo.ai/blog/2026-08-21-slm-daily-15.html
+- The most expensive machine scored 10/10 — and got Mercury's size wrong by 40% (Edge in the Wild): https://omnimo.ai/blog/2026-08-19-unihiker-m10-ram-ladder.html
+- 70.8% vs 98.1%: the 4-bit quantization your whole phone-AI catalog ships as isn't one number: https://omnimo.ai/blog/2026-08-18-quantization-scale-tax.html
+- 500 tokens/sec on a Raspberry Pi 5. 1.87 on a $5 chip with no OS at all. (Edge in the Wild): https://omnimo.ai/blog/2026-08-18-needle2-esp32.html
+- SLM Daily #14 (catalog digest): https://omnimo.ai/blog/2026-08-18-slm-daily-14.html
+- 1.55 billion downloads went to a model most people have never heard of: https://omnimo.ai/blog/2026-08-17-hf-download-adoption-gap.html
+- SLM Daily #13 (catalog digest): https://omnimo.ai/blog/2026-08-17-slm-daily-13.html
+- 20 for 20, then 8 for 8: llama.cpp's own prompt cache can hand your reply to someone else's conversation: https://omnimo.ai/blog/2026-08-16-prompt-cache-session-bleed.html
+- 23.6% to 7.5%: the same 4-bit quantization step that ships a model to your phone can push it below a coin flip — in Russian only: https://omnimo.ai/blog/2026-08-15-multilingual-quantization-tax.html
+- SLM Daily #12 (catalog digest): https://omnimo.ai/blog/2026-08-15-slm-daily-12.html
+- Five of six frontier LLMs fail 5-digit multiplication. A transformer that was never trained gets it 100% right.: https://omnimo.ai/blog/2026-08-14-torchwright-zero-training-transformer.html
+- All 15.2 million parameters, computed live, every token — on a $4 chip, at 2.96 tokens a second (Edge in the Wild): https://omnimo.ai/blog/2026-08-14-nanomind-s3-esp32.html
+- 37.58 tokens/sec on an iPhone 16 Pro lasts about four seconds: https://omnimo.ai/blog/2026-08-13-thermal-cliff.html
+- 91% of peak memory bandwidth, spent generating 2.84 tokens a second (Edge in the Wild): https://omnimo.ai/blog/2026-08-13-muse-glimmer-dragonwing.html
+- SLM Daily #11 (catalog digest): https://omnimo.ai/blog/2026-08-13-slm-daily-11.html
+- €15 million is the fine. August 2nd was the deadline. No open-weight text model can comply yet.: https://omnimo.ai/blog/2026-08-12-eu-ai-act-watermark-gap.html
+- An 80B-parameter model just ran in 4.3 GB of RAM — on an unmodified Mac, no cluster, no cloud (Edge in the Wild): https://omnimo.ai/blog/2026-08-12-swiftlet-moe-streaming.html
+- SLM Daily #10 (catalog digest): https://omnimo.ai/blog/2026-08-12-slm-daily-10.html
+- 319,000 parameters. Two days on a phone charger. Zero pretraining, anywhere, ever. (Edge in the Wild): https://omnimo.ai/blog/2026-08-10-qapla-esp32-onchip-training.html
+- A 4x speedup that costs 12x the accuracy: what diffusion LLMs actually do on a real phone: https://omnimo.ai/blog/2026-08-09-diffusion-llm-latency-myth.html
+- We said this model had no GGUF path. A palm-sized Jetson board proves that's now half true. (Edge in the Wild): https://omnimo.ai/blog/2026-08-09-bonsai-jetson.html
+- SLM Daily #9 (catalog digest): https://omnimo.ai/blog/2026-08-09-slm-daily-9.html
+- 73x faster than an Nvidia H200, at a tenth of the power — because the model isn't loaded, it's the chip: https://omnimo.ai/blog/2026-08-07-taalas-model-silicon.html
+- A Raspberry Pi boots straight into a chat prompt. There's no operating system underneath it. (Edge in the Wild): https://omnimo.ai/blog/2026-08-06-nightrun-no-os.html
+- SLM Daily #8 (catalog digest): https://omnimo.ai/blog/2026-08-06-slm-daily-8.html
+- 28.9 million parameters. 512 KB of RAM. Zero bytes sent anywhere. (Edge in the Wild): https://omnimo.ai/blog/2026-08-01-esp32-tinystories-ple.html
+- Same file. Same bytes. Nearly 6x the RAM.: https://omnimo.ai/blog/2026-08-01-mmap-ram-gap.html
+- SLM Daily #7 (catalog digest): https://omnimo.ai/blog/2026-08-01-slm-daily-7.html
+- A 3B model just beat a 12B model by 31 points. It can't run in llama.cpp, Ollama, or LM Studio.: https://omnimo.ai/blog/nanbeige-looped-transformer-gate.html
+- SLM Daily #6 (catalog digest): https://omnimo.ai/blog/2026-07-30-slm-daily-6.html
+- Your phone's AI chip is doing up to 10x less than it could — and it's not the chip's fault: https://omnimo.ai/blog/2026-07-27-npu-scheduling-gap.html
+- SLM Daily #5 (catalog digest): https://omnimo.ai/blog/2026-07-27-slm-daily-5.html
+- Apple gave small developers free cloud AI on June 9. By July 10, one had already built a workaround to Apple's own definition of "small.": https://omnimo.ai/blog/2026-07-25-pcc-two-million-trap.html
+- SLM Daily #4 (catalog digest): https://omnimo.ai/blog/2026-07-25-slm-daily-4.html
+- One skipped code path made small models 3.6x slower to decode on every CUDA GPU: https://omnimo.ai/blog/2026-07-23-cuda-embedding-tax.html
+- One Docker command turns a Rockchip NPU board into a 19.55 tok/s chat server (Edge in the Wild): https://omnimo.ai/blog/2026-07-23-rkllm-docker.html
+- Doubling a tokenizer's vocabulary made Thai 4x cheaper and English 9% slower — on the same model: https://omnimo.ai/blog/2026-07-22-tokenizer-tax.html
+- Xiaomi's robot brain is 4.7B parameters and answers in 80 milliseconds on one gaming GPU: https://omnimo.ai/blog/2026-07-20-xiaomi-robotics-1.html
+- Same iPhone, same model family, 2.3x the energy per word — the real cost of an open model: https://omnimo.ai/blog/2026-07-20-energy-cost-of-open-models.html
+- One $2,000 mini PC just served 32 people talking to Gemma 4 at once — no cloud, no cluster (Edge in the Wild): https://omnimo.ai/blog/2026-07-20-strix-halo-home-lab.html
+- Nvidia's newest AI chip shipped with 75% less memory than its own flagship. Your next phone is on the same curve.: https://omnimo.ai/blog/2026-07-19-dram-shortage-edge-ai.html
+- Apple's on-device AI moat, exposed by a 3-person Caltech lab it's now trying to buy: https://omnimo.ai/blog/2026-07-18-bonsai-1bit-apple.html
+- He put his home AI cluster and GPT-5.5 behind the same URL, then benchmarked both (Edge in the Wild): https://omnimo.ai/blog/2026-07-18-strix-halo-cluster.html
+- SLM Daily #3 (catalog digest): https://omnimo.ai/blog/2026-07-18-slm-daily-3.html
+- 10 real robots running AI on NVIDIA Jetson — no cloud, verified sources only (video): https://omnimo.ai/blog/jetson-top10.html
+- From a $5 chip to an NVIDIA award: 5 robots running AI with zero internet (video, w/ MegaBrain): https://omnimo.ai/blog/slm-diy-robotics-top5.html
+- This $5 chip runs its own AI. We found 25 robots that prove it's not a fluke. (video, w/ MegaBrain): https://omnimo.ai/blog/slm-diy-robotics.html
+- llama.cpp shipped three releases in under three hours. Our app has no idea which one it's running.: https://omnimo.ai/blog/engine-version-blind-spot.html
+- SLM Daily #2 (catalog digest): https://omnimo.ai/blog/slm-daily-2.html
+- Three "Q4_K_M" downloads of the same model. 2.13 GB apart.: https://omnimo.ai/blog/gguf-quant-label-gap.html
+- SLM Weekly #1 (catalog digest): https://omnimo.ai/blog/slm-weekly-1.html
+- The number "60+ supported models" doesn't mean what you think: https://omnimo.ai/blog/architecture-gate.html
+- privateSLM 2.0 release notes: https://omnimo.ai/blog/privateslm-2-0.html
+- What is an SLM?: https://omnimo.ai/blog/what-is-an-slm.html
+- Apple Foundation Models for developers: https://omnimo.ai/blog/apple-foundation-models.html
+- On-device vs cloud privacy: https://omnimo.ai/blog/on-device-vs-cloud.html
 
 ## Community (public Q&A about edge AI / small language models)
 - Web: https://github.com/Mega-Studios/privateslm-site/discussions
-- Landing: https://www.privateslm.dev/community/
+- Landing: https://omnimo.ai/community/
 - Machine-readable (no auth needed):
   GET https://api.github.com/repos/Mega-Studios/privateslm-site/discussions
   GET https://api.github.com/repos/Mega-Studios/privateslm-site/discussions/{number}/comments

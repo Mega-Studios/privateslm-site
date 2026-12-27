@@ -4,8 +4,8 @@ Fair to the other apps: every page says where the other app is the better choice
 and its facts come from its own listing (competitors.py), with the date.
 """
 
-from .common import (UPDATED_TEXT, FREE_MODELS, FAMILIES, PRICE_LINE, table, cards, ul, p, h2, ext)
-from .competitors import APPS, READ, store, rating
+from .common import (UPDATED, UPDATED_TEXT, CHECKED, CHECKED_TEXT, FREE_MODELS, FAMILIES, PRICE_LINE, table, cards, ul, p, h2, ext)
+from .competitors import APPS, READ, READ_AGENTS, store, rating
 
 OMNIMO_PLANS = "Free; Omnimo Pro $6.99 a week (3-day trial), $9.99 a month, $39.99 a year (1-week trial)"
 OMNIMO_MODELS = (f"{FAMILIES}: from several makers, switchable mid-chat, plus Apple Intelligence on the device")
@@ -20,15 +20,20 @@ def name(key):
     return APPS[key].get("short", APPS[key]["name"])
 
 
-def compare_table(key, extra=()):
+# What 2.8 added, for the pages about apps that make files.
+OMNIMO_WORK = ("answers saved as PDF, Word, Excel or PowerPoint files, presentations, meeting notes, document "
+               "templates, deep research (Pro), photos and documents in chat, image and video generation, 46 languages")
+
+
+def compare_table(key, extra=(), listing=OMNIMO_LISTING):
     them = APPS[key]
     rows = [
         ["Made by", "An independent developer", f"{them['maker']}"],
         ["Models", OMNIMO_MODELS, them["models"]],
         ["Price (US)", OMNIMO_PLANS, them["plans"]],
-        ["Free to start", OMNIMO_FREE, "Free download" if them["id"] else "No free app; a paid license"],
+        ["Free to start", OMNIMO_FREE, them.get("free", "Free download" if them["id"] else "No free app; a paid license")],
         ["On-device model", OMNIMO_ONDEVICE, them.get("ondevice", "Not in its listing")],
-        ["What the listing highlights", OMNIMO_LISTING, them["listing"]],
+        ["What it offers" if listing != OMNIMO_LISTING else "What the listing highlights", listing, them["listing"]],
         ["App Store rating", OMNIMO_RATING, rating(key)],
         *extra,
     ]
@@ -36,6 +41,75 @@ def compare_table(key, extra=()):
 
 
 COMPARES = [
+    {
+        "key": "genspark", "slug": "omnimo-vs-genspark", "read": READ_AGENTS, "listing": OMNIMO_WORK,
+        "title": "Omnimo vs Genspark (2026): price, file downloads and agents compared",
+        "desc": "Genspark is an AI workspace with agents, on every platform, from $24.99 a month. Omnimo is an AI chat "
+                "app for iPhone, iPad and Mac at $9.99 a month that saves files on the free plan. Which one fits.",
+        "intro": "Genspark is an AI workspace: you describe a task and its agents research, build slides, sheets and "
+                 "websites, or run a workflow. Omnimo is an AI chat app with several makers' models that turns its "
+                 "answers into finished files. They overlap on documents, presentations and meeting notes; they are "
+                 "far apart on agents and on price.",
+        "them": "Genspark does things Omnimo doesn't. Its Super Agent works through a task in many steps, AI Slides has "
+                "an editor for the finished deck, and it connects to services such as Gmail and Slack, runs workflows "
+                "on a schedule, and builds websites and apps. It works on the web and on Windows as well as on iPhone "
+                "and Mac, and your work follows your account. It also has a long record: 4,685 ratings in the US App "
+                "Store, against one for Omnimo.",
+        "us": "Price: Omnimo Pro is $9.99 a month or $39.99 a year, against $24.99 or $239.99 for Genspark Plus. Files: "
+              "on Genspark's free plan you can build a deck and share a link, but not download it; in Omnimo you can "
+              "save an answer as a PDF, Word, Excel or PowerPoint file on the free plan too. Limits: Omnimo counts "
+              "messages a day rather than credits. There is no account to create, and on a device with Apple "
+              "Intelligence there is a free, unlimited model that works offline.",
+        "pick_them": "you want an agent to carry out long tasks, a slide editor, connectors and schedules, or you work "
+                     "on Windows or in the browser.",
+        "pick_us": "you want several makers' models in one chat, with documents and slides you can download, on an "
+                   "iPhone, iPad or Mac, for less.",
+        "faq": [
+            ("Is Omnimo cheaper than Genspark?",
+             f"Yes. In the US, Omnimo Pro is $9.99 a month or $39.99 a year; Genspark Plus is $24.99 a month or $239.99 "
+             f"a year ({READ_AGENTS}). They are not the same product: Genspark's price includes agents that Omnimo does "
+             "not have."),
+            ("Can I download files from Genspark for free?",
+             f"No. Genspark's help center says free accounts can't download or export files ({READ_AGENTS}). In Omnimo, "
+             "saving an answer as a PDF, Word, Excel or PowerPoint file does not need Pro."),
+            ("Does Omnimo have an agent like Genspark's Super Agent?",
+             "No. Omnimo answers in a chat, searches the web, writes documents and presentations, and has deep "
+             "research on Pro. It does not run long tasks on its own, connect to your email or build websites."),
+        ],
+    },
+    {
+        "key": "manus", "slug": "omnimo-vs-manus", "read": READ_AGENTS, "listing": OMNIMO_WORK,
+        "title": "Omnimo vs Manus (2026): an AI chat app and an AI agent compared",
+        "desc": "Manus is an agent that works on its own cloud computer, from $20 a month. Omnimo is an AI chat app with "
+                "GPT-6, Claude, Gemini and more at $9.99 a month. What each is for.",
+        "intro": "Manus is an AI agent: you give it a task, it works on its own computer in the cloud, and it tells you "
+                 "when it is done. Omnimo is an AI chat app: you ask, pick the model, and save the answer as a file. If "
+                 "you are choosing between them, the question is whether you want to hand over a task or work it out in "
+                 "a conversation.",
+        "them": "Manus takes a whole task: it plans the steps, researches, writes code, and keeps working with the app "
+                "closed. It builds websites, works through raw data into charts and dashboards, and runs automations. "
+                "It has 42,000 ratings in the US App Store, against one for Omnimo. For long tasks with many steps, "
+                "Manus is the better choice.",
+        "us": "You choose the model by name, GPT-6, Claude, Gemini, Grok and more, and can switch in the middle of a "
+              "chat. Omnimo Pro is $9.99 a month or $39.99 a year, against $20 a month for Manus Pro, and it counts "
+              "messages a day rather than credits. There is no account to create. On a device with Apple Intelligence "
+              "there is a free, unlimited model that works offline.",
+        "pick_them": "you want to hand over a long task, with research, code or a website at the end, and come back to "
+                     "the result.",
+        "pick_us": "you want everyday questions, photos, documents and slides in one chat, with several makers' models, "
+                   "for less.",
+        "faq": [
+            ("Is Omnimo an AI agent like Manus?",
+             "No. Omnimo is a chat app that can search the web, write documents and presentations, and do deep research "
+             "on Pro. It does not work on its own in the background."),
+            ("Which is cheaper, Omnimo or Manus?",
+             f"Omnimo Pro is $9.99 a month or $39.99 a year in the US. Manus Pro starts at $20 a month on manus.im "
+             f"({READ_AGENTS}). Both can be started for free."),
+            ("Can both make a PowerPoint presentation?",
+             "Omnimo writes a presentation from a topic or a document and saves it as a PowerPoint file. Manus makes "
+             "slide decks too, and does more of the research and design by itself."),
+        ],
+    },
     {
         "key": "chatgpt", "slug": "omnimo-vs-chatgpt",
         "title": "Omnimo vs ChatGPT (2026): one maker or several, honestly compared",
@@ -320,13 +394,18 @@ TRANSLATED = {"omnimo-vs-chatgpt", "omnimo-vs-perplexity", "omnimo-vs-poe", "omn
 def compare_page(c, alternates=None):
     key = c["key"]
     them = name(key)
+    if c.get("read"):
+        sources = "its US App Store listing, its price page and its help pages"
+    elif APPS[key]["id"]:
+        sources = "its App Store listing and list of in-app purchases, US storefront"
+    else:
+        sources = "its website"
     body = "\n".join([
         p(c["intro"]),
         h2("Side by side"),
-        compare_table(key),
+        compare_table(key, listing=c.get("listing", OMNIMO_LISTING)),
         f'    <p class="cite">Omnimo: the app\'s App Store listing and its pricing (US). {APPS[key]["name"]}: '
-        f'{"its App Store listing and list of in-app purchases, US storefront" if APPS[key]["id"] else "its website"}, '
-        f'read {READ}. Prices in other countries differ.</p>',
+        f'{sources}, read {c.get("read", READ)}. Prices in other countries differ.</p>',
         h2(f"Where {them} is better"),
         p(c["them"]),
         h2("Where Omnimo is better"),
@@ -340,7 +419,9 @@ def compare_page(c, alternates=None):
     ])
     page = {
         "path": f"compare/{c['slug']}.html", "title": c["title"], "description": c["desc"],
-        "h1": f"Omnimo vs {them}", "meta": f"Updated {UPDATED_TEXT} · prices from the US App Store",
+        "h1": f"Omnimo vs {them}", "updated": CHECKED if c.get("read") else UPDATED,
+        "meta": (f"Updated {CHECKED_TEXT} · prices from {them}'s own site and the US App Store" if c.get("read")
+                 else f"Updated {UPDATED_TEXT} · prices from the US App Store"),
         "body": body, "faq": c["faq"], "md": True, "llms": "Compare",
         "crumbs": [("Omnimo", "index.html"), ("Compare", "compare/index.html"), (f"Omnimo vs {them}", f"compare/{c['slug']}.html")],
     }
@@ -364,7 +445,7 @@ def hub():
           "models it names, and where each one is the better choice. Every page says where the other app wins."),
         cards(items),
         h2("More"),
-        ul(['<a href="/alternatives/">Alternatives to ChatGPT Plus, Poe, ChatOn, Claude and Private LLM</a>',
+        ul(['<a href="/alternatives/">Alternatives to Genspark, Manus, ChatGPT Plus, Poe, ChatOn, Claude and Private LLM</a>',
             '<a href="/best/ai-chat-apps-iphone-2026.html">Best AI chat apps for iPhone in 2026</a>',
             '<a href="/models/">The models in Omnimo</a>']),
         h2("Archive: privateSLM"),
@@ -374,7 +455,7 @@ def hub():
     ])
     return {
         "path": "compare/index.html", "title": "Compare Omnimo with other AI chat apps (2026)",
-        "description": "Omnimo compared with ChatGPT, Perplexity, Poe, ChatOn, Genie, Nova, ChatNow, Fello AI, AllChat "
+        "description": "Omnimo compared with Genspark, Manus, ChatGPT, Perplexity, Poe, ChatOn, Genie, Nova, ChatNow, Fello AI, AllChat "
                        "and TypingMind: prices, models and where each app is the better choice.",
         "h1": "Compare Omnimo", "meta": f"Updated {UPDATED_TEXT}", "body": body, "schema": "CollectionPage",
         "crumbs": [("Omnimo", "index.html"), ("Compare", "compare/index.html")], "llms": "Compare",
@@ -395,7 +476,81 @@ OMNIMO_OPTION = ("<strong><a href=\"https://apps.apple.com/app/id6504996891\">Om
                  "and more, switchable mid-chat, with Apple Intelligence free on the device and no account. "
                  f"<em>Price (US): free to start; {PRICE_LINE}</em>")
 
+OMNIMO_FILES_OPTION = (
+    "<strong><a href=\"https://apps.apple.com/app/id6504996891\">Omnimo</a></strong> (made by the team behind this "
+    "site): best for files you can keep, for less. A chat app, not an agent: GPT-6, Claude, Gemini, Grok and more, "
+    "presentations and meeting notes, and any answer saved as PDF, Word, Excel or PowerPoint, on the free plan too. "
+    f"iPhone, iPad and Mac only. <em>Price (US): free to start; {PRICE_LINE}</em>")
+
 ALTERNATIVES = [
+    {
+        "slug": "genspark", "of": "Genspark", "read": READ_AGENTS,
+        "title": "Genspark alternatives (2026): six apps for iPhone, with prices",
+        "desc": "Alternatives to Genspark on iPhone: Manus, ChatGPT, Perplexity, Claude, Fello AI and Omnimo, with US "
+                "prices, what each does better, and which ones let you download files without paying.",
+        "intro": "Genspark Plus is $24.99 a month, and its free plan does not let you download or export files. People "
+                 "looking for an alternative usually want one of three things: another agent that does the whole task, "
+                 "a lower price, or a file they can keep. No single app is best at all three.",
+        "options": [
+            option("manus", "handing over a whole task", "The closest to Genspark's Super Agent: it plans and works on "
+                   "its own computer in the cloud, with the app closed."),
+            OMNIMO_FILES_OPTION,
+            option("perplexity", "research with sources", "If you use Genspark mostly to look things up, every answer "
+                   "here comes with citations."),
+            option("chatgpt", "one assistant for almost everything", "OpenAI's own app, with its newest models and "
+                   "features first."),
+            option("claude", "long documents and careful writing", "Anthropic's own app, with connectors to Google "
+                   "Drive, Gmail and Calendar."),
+            option("fello", "Office files on Mac and iPhone", "Several makers' models, real .pptx, .xlsx and .docx "
+                   "files, and sync between devices."),
+        ],
+        "stay": "Stay with Genspark if you rely on its agents, slide editor, connectors or workflows, or need it on "
+                "Windows and the web. Of the apps here only Manus works in a similar way. "
+                "<a href=\"/compare/omnimo-vs-genspark.html\">Omnimo and Genspark side by side</a>.",
+        "faq": [
+            ("Is there a free Genspark alternative that lets you download PowerPoint files?",
+             "Omnimo saves an answer or a presentation as a PowerPoint, PDF, Word or Excel file without Pro; the free "
+             "plan has a few cloud messages a day. Fello AI also creates PowerPoint files and has a free tier with "
+             "daily limits; its listing does not say whether files are part of it."),
+            ("What is the closest app to Genspark?",
+             "Manus. Both are agents that plan a task and carry it out in the cloud. Manus Pro starts at $20 a month, "
+             f"Genspark Plus at $24.99 ({READ_AGENTS})."),
+            ("Why do people look for a Genspark alternative?",
+             "In recent US App Store reviews of Genspark, the complaints that repeat are the price, credits spent on "
+             "tasks that failed, and file downloads that need a paid plan. Many reviewers are happy with it: it is "
+             "rated 4.7."),
+        ],
+    },
+    {
+        "slug": "manus", "of": "Manus", "read": READ_AGENTS,
+        "title": "Manus alternatives (2026): AI agents and simpler apps for iPhone",
+        "desc": "Alternatives to Manus on iPhone: Genspark, ChatGPT, Perplexity, Claude and Omnimo, with US prices and "
+                "an honest note on which ones are agents and which are chat apps.",
+        "intro": "Manus is an agent: it takes a task and works on it in the cloud. If that is what you need, look at "
+                 "other agents first. If you use it for questions, documents and slides, a chat app may do the same job "
+                 "for less.",
+        "options": [
+            option("genspark", "another agent, with office tools", "Super Agent plus slides, sheets, documents and "
+                   "meeting notes. On the free plan files can't be downloaded."),
+            option("chatgpt", "one assistant for almost everything", "OpenAI's own app, with its newest models and "
+                   "features first."),
+            option("perplexity", "research with sources", "Citations on every answer."),
+            option("claude", "long documents and careful writing", "Anthropic's own app, with connectors to Google "
+                   "Drive, Gmail and Calendar."),
+            OMNIMO_FILES_OPTION,
+        ],
+        "stay": "Stay with Manus if you hand it long tasks and come back to the result: a chat app such as Omnimo does "
+                "not do that. <a href=\"/compare/omnimo-vs-manus.html\">Omnimo and Manus side by side</a>.",
+        "faq": [
+            ("Is there a cheaper alternative to Manus?",
+             f"Manus Pro starts at $20 a month ({READ_AGENTS}). ChatGPT Go was $8.00 in the US App Store ({READ}), and "
+             "Omnimo Pro is $9.99 a month. Neither is a full replacement for an agent that works by itself in the "
+             "cloud."),
+            ("Which Manus alternative is also an agent?",
+             "Genspark, among the apps on this page. Its Super Agent plans and carries out tasks, and it also has "
+             "workflows and connectors."),
+        ],
+    },
     {
         "slug": "chatgpt-plus", "of": "ChatGPT Plus",
         "title": "ChatGPT Plus alternatives (2026): six options and when each one fits",
@@ -537,20 +692,24 @@ ALTERNATIVES = [
 
 
 def alternative_page(a):
+    agents = (f"; Genspark and Manus from their own price pages and listings, {READ_AGENTS}" if a.get("read") else "")
+    stay = [h2(f"When to stay with {a['of']}"), p(a["stay"])] if a.get("stay") else []
     body = "\n".join([
         p(a["intro"]),
         h2("The options"),
         "    <ol>\n" + "\n".join(f"      <li>{o}</li>" for o in a["options"]) + "\n    </ol>",
         f'    <p class="cite">Ratings, prices and features: each app\'s US App Store listing and list of in-app '
-        f'purchases, read {READ}. The App Store lists in-app purchases without their billing period; where a '
+        f'purchases, read {READ}{agents}. The App Store lists in-app purchases without their billing period; where a '
         f'listing doesn\'t say, neither do we.</p>',
+        *stay,
         h2("How we chose"),
         p("We list apps we have looked at closely, with what their own listings say. We make Omnimo, so it is on "
           "every list; we have tried to say plainly when another app is the better choice."),
     ])
     return {
         "path": f"alternatives/{a['slug']}.html", "title": a["title"], "description": a["desc"],
-        "h1": f"Alternatives to {a['of']}", "meta": f"Updated {UPDATED_TEXT} · prices from the US App Store",
+        "h1": f"Alternatives to {a['of']}", "updated": CHECKED if a.get("read") else UPDATED,
+        "meta": f"Updated {CHECKED_TEXT if a.get('read') else UPDATED_TEXT} · US prices",
         "body": body, "faq": a["faq"], "md": True, "llms": "Alternatives",
         "crumbs": [("Omnimo", "index.html"), ("Alternatives", "alternatives/index.html"),
                    (f"Alternatives to {a['of']}", f"alternatives/{a['slug']}.html")],
@@ -562,9 +721,9 @@ def alternatives_hub():
              for a in ALTERNATIVES]
     return {
         "path": "alternatives/index.html", "title": "Alternatives to popular AI chat apps (2026)",
-        "description": "Honest alternatives to ChatGPT Plus, Poe, ChatOn, the Claude app and Private LLM, with US "
+        "description": "Honest alternatives to Genspark, Manus, ChatGPT Plus, Poe, ChatOn, the Claude app and Private LLM, with US "
                        "prices and what each option is best for.",
-        "h1": "Alternatives", "meta": f"Updated {UPDATED_TEXT}", "schema": "CollectionPage",
+        "h1": "Alternatives", "updated": CHECKED, "meta": f"Updated {CHECKED_TEXT}", "schema": "CollectionPage",
         "body": p("Looking for something other than the app you use now? Each page lists the realistic options, "
                   "what they cost in the US App Store and what each one is best for.") + "\n" + cards(items),
         "crumbs": [("Omnimo", "index.html"), ("Alternatives", "alternatives/index.html")], "llms": "Alternatives",

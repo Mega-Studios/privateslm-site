@@ -12,6 +12,9 @@ period of a plan), the pages say that it isn't stated instead of guessing.
 """
 
 READ = "25 November 2026"
+# Genspark and Manus: read on 2026-12-27 from the App Store, genspark.ai/helpcenter/membership-plans
+# and manus.im/pricing. An app with its own "read" date is quoted with it.
+READ_AGENTS = "27 December 2026"
 
 APPS = {
     "chatgpt": {
@@ -148,6 +151,27 @@ APPS = {
         "models": "GGUF models you download from Hugging Face and run on the device",
         "listing": "offline chat, Hugging Face search inside the app",
     },
+    "genspark": {
+        "name": "Genspark AI Workspace", "short": "Genspark", "maker": "Genspark", "id": "6739554054",
+        "site": "https://www.genspark.ai", "read": READ_AGENTS,
+        "rating": "4.7", "ratings": "4,685",
+        "plans": "Plus $24.99 a month or $239.99 a year, Pro $249.99 a month (Genspark's help center); usage is "
+                 "counted in credits",
+        "free": "100 credits a day, up to a lifetime limit; files can't be downloaded or exported",
+        "models": "GPT, Claude, Gemini, Grok and others, as its listing names them",
+        "listing": "Super Agent, AI Slides, Sheets, Docs and Developer, meeting notes, image and video generation, "
+                   "deep research",
+    },
+    "manus": {
+        "name": "Manus - AI Agent & Automation", "short": "Manus", "maker": "Butterfly Effect", "id": "6740909540",
+        "site": "https://manus.im", "read": READ_AGENTS,
+        "rating": "4.7", "ratings": "42,000",
+        "plans": "Pro from $20 a month, Max from $200 a month (manus.im); usage is counted in credits",
+        "free": "300 credits a day",
+        "models": "Manus 2.0 Lite on the free plan, Manus 2.0 and 2.0 Max on Pro",
+        "listing": "an agent with its own cloud computer that works with the app closed, slides, spreadsheets, wide "
+                   "research, websites, image and video generation",
+    },
     "grok": {
         "name": "Grok", "maker": "xAI", "id": "6670324846", "site": "https://x.ai",
         "rating": "4.9", "ratings": "1.63 million",
@@ -167,4 +191,4 @@ def rating(key):
     app = APPS[key]
     if not app["rating"]:
         return "not on the App Store (a web app)"
-    return f"{app['rating']} from {app['ratings']} ratings (US App Store, {READ})"
+    return f"{app['rating']} from {app['ratings']} ratings (US App Store, {app.get('read', READ)})"

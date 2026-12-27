@@ -16,7 +16,7 @@ import sys
 
 RES, SITE, CHARTS, METAL_GB = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4])
 DATE = "October 12, 2026"
-BASE = "https://www.privateslm.dev"
+BASE = "https://omnimo.ai"
 
 # file -> (display name, model page or None, how it is offered in privateSLM)
 MODELS = collections.OrderedDict([

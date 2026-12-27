@@ -1,20 +1,24 @@
-# privateslm.dev — site
+# omnimo.ai — site
 
 Static site for **Omnimo** (the iOS/Mac AI chat app, App Store id 6504996891, called
 privateSLM until October 2026): the landing page, support, privacy policy and the blog.
-The domain keeps the old name.
 
-Domain `privateslm.dev` is purchased through Vercel Domains. Hosting is migrating
-from GitHub Pages to Vercel to avoid manual DNS config (Vercel domains attach to
-Vercel projects with zero DNS records) and to avoid two live copies of the same
-site (duplicate content is bad for SEO):
+The site is at `https://omnimo.ai` (since 27 December 2026; before that, `www.privateslm.dev`).
+A push to `main` deploys it to the Vercel project `privateslm-site`. Both domains are
+registered with Vercel and attached to that project; `www.omnimo.ai` redirects to
+`omnimo.ai`. **Keep `privateslm.dev` renewed and attached**: `vercel.json` forwards every
+page of it to the same page here, app builds open `/privacy` and `/support` there, and old
+builds read `models.json` there, which is served on both domains and not forwarded.
 
-1. Import this repo as a Vercel project (Framework Preset: Other — no build step,
-   it's plain static HTML).
-2. Project Settings → Domains → add `privateslm.dev`. Since the domain is owned by
-   the same Vercel account, it attaches without copying any DNS records.
-3. Once the Vercel deployment is confirmed working, disable the GitHub Pages
-   deployment for this repo so `privateslm.dev` is the single canonical origin.
+GitHub Pages still serves a copy at `mega-studios.github.io/privateslm-site/` for old
+builds; its canonical links point to `omnimo.ai`.
+
+## Visitor counts
+
+`assets/site.js` loads Vercel Web Analytics (no cookies) and sends an "App Store" event
+when a link to the App Store is pressed, with the page it was pressed on. It runs only on
+`omnimo.ai`. `scripts/promo.py` puts the tag in every page. `privacy.html`, "This website",
+describes it: change both together.
 
 ## MegaBrain promotion
 
@@ -122,4 +126,4 @@ exist for it.
   without that rule (GitHub Pages).
 - `privateslm.app` is not ours. It was registered at GoDaddy on 2026-02-23 by
   someone else and shows a parking page; every domain we own is in Vercel. Never
-  link to it — the site is `www.privateslm.dev`.
+  link to it — the site is `omnimo.ai`.

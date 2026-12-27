@@ -2,12 +2,63 @@
 keywords (summarize, pdf, homework, translate, email) and the audit's jobs J1-J3.
 """
 
-from .common import UPDATED_TEXT, cards, ul, p, h2
+from .common import UPDATED, UPDATED_TEXT, CHECKED, CHECKED_TEXT, cards, ul, p, h2
 
 APPLE_DEVICES = ("iPhone 15 Pro and Pro Max, iPhone 16 or later, iPhone Air, iPads with M1 or later, iPad mini with "
                  "A17 Pro or later, and Macs with M1 or later")
 
 USE_CASES = [
+    {
+        "slug": "presentations", "new": True, "h1": "Make a presentation with AI on iPhone, iPad or Mac",
+        "title": "AI presentation maker for iPhone and Mac: save as PowerPoint — Omnimo",
+        "desc": "Give Omnimo a topic or a document and get a presentation you can save as a PowerPoint file or a PDF, on "
+                "the free plan too. How to do it, and what it can't do.",
+        "intro": "Give Omnimo a topic, or attach a document, and it writes a presentation: a title and slides with "
+                 "points and tables. Save it as a PowerPoint file, which also opens in Keynote, or as a PDF.",
+        "steps": ["Ask in a chat: <em>Make a 10-slide presentation about how solar panels work, for a school class.</em> "
+                  "Or attach a document and ask for slides from it.",
+                  "Change what you don't like in words: <em>Add a slide on cost</em>, <em>Shorter bullets</em>.",
+                  "Tap Save as file under the answer and choose PowerPoint or PDF. The file also stays in My files."],
+        "model": "Any model can write one, the free ones included. For a presentation that has to argue a point, try a "
+                 "flagship such as Claude Sonnet 5.5 or GPT-6 Sol. The design is plain: Omnimo has no slide editor and "
+                 "adds no pictures, so finish the look in PowerPoint or Keynote. If you want an editor and designed "
+                 "slides, <a href=\"/compare/omnimo-vs-genspark.html\">Genspark</a> does more.",
+        "privacy": "Your request goes to the model you picked, through Omnimo's server, which doesn't keep it. A "
+                   "document is read on your device and its text goes with the request. The PowerPoint file is made on "
+                   "your device.",
+        "prompts": [("/prompts/documents/summarize-document.html", "Summarize a document"),
+                    ("/prompts/study/explain-like-im-12.html", "Explain it simply")],
+        "faq": [("Can I download the PowerPoint file for free?", "Yes. Saving a file does not need Omnimo Pro. The free "
+                 "plan has a few cloud messages a day, and each request for slides uses one."),
+                ("Can I edit the presentation?", "Yes, in PowerPoint or Keynote: it is a normal .pptx file. In Omnimo you "
+                 "change it by asking, and save it again.")],
+    },
+    {
+        "slug": "meeting-notes", "new": True, "h1": "Meeting notes with AI on iPhone and Mac",
+        "title": "AI meeting notes on iPhone and Mac: record, transcribe, summarize — Omnimo",
+        "desc": "Record a meeting in Omnimo, or add an audio file, and get a transcript with a summary, the decisions and "
+                "the action items. Where the audio is processed, and what Omnimo can't do.",
+        "intro": "Record a meeting in the room with your iPhone, iPad or Mac, or add a recording you already have. Omnimo "
+                 "writes down what was said and turns it into notes: a summary, the decisions, and who does what.",
+        "steps": ["Tell the people in the room you are recording, and ask if that is all right: in many places the law "
+                  "requires it.",
+                  "In Omnimo choose Record a meeting, or attach an audio file such as a voice memo.",
+                  "Ask for the notes, then save them as a Word or PDF file, or ask questions: <em>What did we decide "
+                  "about the budget?</em>"],
+        "model": "Any model writes the notes from the transcript. For a long meeting, Omnimo Pro reads the whole "
+                 "transcript in one go.",
+        "privacy": "Apple's speech recognition writes the transcript: on your device where your system and language allow "
+                   "it, otherwise with Apple's speech service. The recording is deleted once the text is in the chat. "
+                   "The text goes to the model you pick to write the notes; with Apple Intelligence it stays on the "
+                   "device.",
+        "prompts": [("/prompts/documents/extract-dates.html", "Pull out every date and deadline"),
+                    ("/prompts/email/follow-up.html", "Follow up without being pushy")],
+        "faq": [("Can Omnimo join a Zoom or Teams call?", "No. It records through your device's microphone, or works from "
+                 "an audio file. It does not send a bot to the call."),
+                ("How long can a recording be?", "Up to four hours."),
+                ("Does it know who is speaking?", "No. The transcript has times, not names. The notes name people when "
+                 "the words make it clear.")],
+    },
     {
         "slug": "summarize-pdf", "h1": "Summarize a PDF on iPhone, iPad or Mac",
         "title": "Summarize a PDF with AI on iPhone, iPad and Mac — Omnimo",
@@ -164,7 +215,8 @@ def page(u):
     ])
     return {
         "path": f"use-cases/{u['slug']}.html", "title": u["title"], "description": u["desc"], "h1": u["h1"],
-        "meta": f"Updated {UPDATED_TEXT}", "body": body, "faq": u["faq"], "md": True, "llms": "Use cases",
+        "updated": CHECKED if u.get("new") else UPDATED,
+        "meta": f"Updated {CHECKED_TEXT if u.get('new') else UPDATED_TEXT}", "body": body, "faq": u["faq"], "md": True, "llms": "Use cases",
         "crumbs": [("Omnimo", "index.html"), ("Use cases", "use-cases/index.html"), (u["h1"], f"use-cases/{u['slug']}.html")],
     }
 
@@ -173,7 +225,7 @@ def hub():
     items = [(f"/use-cases/{u['slug']}.html", "Use case", u["h1"], u["desc"]) for u in USE_CASES]
     return {
         "path": "use-cases/index.html", "title": "What you can do with Omnimo: AI use cases on iPhone, iPad and Mac",
-        "description": "Summarize a PDF, get homework help from a photo, translate, write emails, ask about a photo and "
+        "description": "Make a presentation, take meeting notes, summarize a PDF, get homework help from a photo, translate, write emails, ask about a photo and "
                        "make images with Omnimo, the AI chat app with GPT-6, Claude, Gemini and more.",
         "h1": "Use cases", "meta": f"Updated {UPDATED_TEXT}", "schema": "CollectionPage",
         "body": p("The things people most often open Omnimo for, and how to do each one.") + "\n" + cards(items),

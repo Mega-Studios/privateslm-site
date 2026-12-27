@@ -2,7 +2,7 @@
 """The MegaBrain promotion every page carries, and the Smart App Banner.
 
 Usage:  python3 scripts/promo.py
-Writes: an orange bar at the top of every HTML page (it stays in view while
+Writes: the assets/site.js tag (visitor counts), an orange bar at the top of every HTML page (it stays in view while
 the page scrolls), a banner at the end of every blog post, and the
 apple-itunes-app meta tag (Safari's Smart App Banner for Omnimo) in the
 <head> of every page. Idempotent.
@@ -21,6 +21,8 @@ URL = "https://getmegabrain.com/?utm_source=privateslm.dev"
 
 # Safari on iPhone and iPad shows a "get the app" banner for Omnimo.
 APP_BANNER = '  <meta name="apple-itunes-app" content="app-id=6504996891">'
+# Page views and App Store presses; see assets/site.js.
+SITE_JS = '<script defer src="{up}assets/site.js"></script>'
 # circuitai/ only forwards to another product; the legal and help pages carry no
 # promotion (they still get the Smart App Banner).
 NO_APP_BANNER = {"circuitai/index.html"}
@@ -69,6 +71,14 @@ def app_banner(text: str) -> str:
     return text[:at] + APP_BANNER + "\n" + text[at:]
 
 
+def site_js(text: str, rel: str) -> str:
+    """Put assets/site.js at the end of <head>."""
+    if "assets/site.js" in text or "</head>" not in text:
+        return text
+    tag = SITE_JS.format(up="../" * rel.count("/"))
+    return text.replace("</head>", f"  {tag}\n</head>", 1)
+
+
 def apply() -> int:
     changed = 0
     for path in sorted(ROOT.rglob("*.html")):
@@ -77,6 +87,8 @@ def apply() -> int:
         rel = path.relative_to(ROOT).as_posix()
         text = path.read_text(encoding="utf-8")
         new = text if rel in NO_APP_BANNER else app_banner(text)
+        if rel not in NO_APP_BANNER:
+            new = site_js(new, rel)
         if rel not in NO_BAR:
             new = place(new, "biz-bar", BAR, after="<body>")
         is_post = path.parent.name == "blog" and path.name != "index.html"
