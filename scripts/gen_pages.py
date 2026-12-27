@@ -6,7 +6,7 @@ Usage:  python3 scripts/gen_pages.py
 Writes: every page described in scripts/pagedata/ (HTML, plus a .md copy for the
 pages marked `md`), their <url> entries in sitemap.xml, the generated list of pages in
 llms.txt (between the `pages:start` / `pages:end` lines), and then runs promo.py so
-each page gets the MegaBrain bar and the Smart App Banner. Idempotent.
+each page gets the visit counter and the Smart App Banner. Idempotent.
 
 The words live in scripts/pagedata/*.py; this file only lays them out. Facts about
 Omnimo (models, prices, limits, privacy) come from the app repo
@@ -487,7 +487,7 @@ def main():
         text = (ROOT / src).read_text(encoding="utf-8")
         if src == "index.html":
             text = "<article>" + re.sub(r"(?s).*?<section class=\"panel hero\">", "", text)
-            text = re.sub(r'(?s)<section class="panel biz".*', "", text) + "</article>"
+            text = re.sub(r'(?s)<footer>.*', "", text) + "</article>"
             text = re.sub(r'<a class="rename-note".*?</a>', "", text, flags=re.S)
             text = re.sub(r'<div class="(kicker|stats|stat|num|label)">', "<div>", text)
         (ROOT / md_path(src)).write_text(to_markdown(page, text), encoding="utf-8")

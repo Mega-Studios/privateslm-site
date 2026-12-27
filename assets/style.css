@@ -267,11 +267,7 @@ article a.biz-banner:hover { background: rgba(255, 122, 26, .2); text-decoration
 }
 .biz-banner:hover .biz-cta { background: var(--biz-hi); }
 
-/* home page: the MegaBrain panel and footer link in the same colour */
-.panel.biz .kicker { color: var(--biz); }
-.panel.biz .btn.solid { background: var(--biz); border-color: var(--biz); color: var(--biz-ink); }
-.panel.biz .btn.solid:hover { background: var(--biz-hi); border-color: var(--biz-hi); color: #000; }
-.panel.biz::after { background: radial-gradient(ellipse 90% 55% at 50% 115%, rgba(255, 122, 26, 0.30), transparent 60%); }
+/* home page: the MegaBrain footer link in the same colour */
 footer a.biz-link { color: var(--biz); }
 
 @media (max-width: 640px) {
