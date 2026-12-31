@@ -13,6 +13,20 @@ builds read `models.json` there, which is served on both domains and not forward
 GitHub Pages still serves a copy at `mega-studios.github.io/privateslm-site/` for old
 builds; its canonical links point to `omnimo.ai`.
 
+## The desktop app's requests
+
+The OmniMo app for Mac and Windows talks to this site: people sign in to it at `/device`,
+and it asks `/api/…` for its models, its chat and its limits. None of that lives here.
+`middleware.js` passes `/api/*` and `/device` on to the gateway (repository
+`Mega-Studios/omnimo`, `gateway/`, a Cloudflare Worker) and streams the answers back; the
+domain's DNS is at Vercel, so the Worker cannot take those paths itself. Everything else
+is the static site, as before.
+
+Set `PROXY_SECRET` in the Vercel project (Production) to the same value as the Worker's
+`PROXY_SECRET` secret. With it the gateway believes the visitor's address and country as
+Vercel reports them; without it every request looks like it comes from Vercel, and the
+gateway's per-address limits on sign-ins count everybody together.
+
 ## The look
 
 `assets/style.css` is the whole design. `scripts/layout.py` holds the parts every page
