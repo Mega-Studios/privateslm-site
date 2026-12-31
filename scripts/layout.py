@@ -208,7 +208,7 @@ def footer(path: str, lang: str = "en", alternates=None) -> str:
         company = [("Blog", "/blog/"), ("Comparisons", "/compare/"), ("Alternatives", "/alternatives/"),
                    ("Fact sheet", "/facts.html"), ("Help and support", "/support.html"), ("Brand", "/brand.html"),
                    ("AI status pages", "/status/"), ("Privacy", "/privacy.html"),
-                   ("Terms", "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")]
+                   ("Terms", "/terms.html")]
     else:
         product = [(w["home"], home), (w["models"], f"{home}#models"), (w["compare"], f"{home}#compare"),
                    (w["pricing"], f"{home}#facts")]

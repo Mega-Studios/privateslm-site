@@ -267,6 +267,16 @@
       "permanent": false
     },
     {
+      "source": "/terms",
+      "destination": "/terms.html",
+      "permanent": false
+    },
+    {
+      "source": "/terms/",
+      "destination": "/terms.html",
+      "permanent": false
+    },
+    {
       "source": "/pricing",
       "destination": "/pricing.html",
       "permanent": false
